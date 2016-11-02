@@ -21,5 +21,12 @@ To build for little endian:
 
 Or big:
 
+Fedora:
+
     make ARCH=powerpc CROSS_COMPILE=powerpc64-linux-gnu- pseries_defconfig
     make ARCH=powerpc CROSS_COMPILE=powerpc64-linux-gnu- vmlinux
+
+Ubuntu:
+
+    make ARCH=powerpc CROSS_COMPILE=powerpc-linux-gnu- pseries_defconfig
+    make ARCH=powerpc CROSS_COMPILE=powerpc-linux-gnu- vmlinux
