@@ -15,3 +15,13 @@ Matrix of notable little endian-related features and which kernel version they w
 1. Kernel is able to switch to the endian it is compiled for on entry.
 2. The ability to configure the kernel to be built little endian - this essentially the epoch for LE.
 3. Ability to switch the endian of the build (via .config), without needing to `make clean`.
+
+
+## Active stable branches with no LE support
+
+| Kernel Version
+|---------------
+| 3.2.y
+| 3.4.y
+| 3.10.y
+| 3.12.y
