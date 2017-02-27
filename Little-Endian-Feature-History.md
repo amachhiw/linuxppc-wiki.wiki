@@ -1,0 +1,17 @@
+Matrix of notable little endian-related features and which kernel version they were introduced in.
+
+***This does not take into account backports to stable branches.***
+
+| Kernel Version | Feature                  
+|----------------|--------
+| 3.13           | `FIXUP_ENDIAN`<sup>1</sup>
+| 3.13           | `CONFIG_CPU_LITTLE_ENDIAN`<sup>2</sup>
+| ...            |
+| 3.16           | ELFv2 kernel
+| 3.16           | ppc64le zImage
+| ...            |
+| 4.10           | Bi-endian build w/out clean <sup>3</sup> |
+
+1. Kernel is able to switch to the endian it is compiled for on entry.
+2. The ability to configure the kernel to be built little endian - this essentially the epoch for LE.
+3. Ability to switch the endian of the build (via .config), without needing to `make clean`.
