@@ -1,0 +1,12 @@
+Matrix of notable Power9-related features and which kernel version they were introduced in.
+
+***This does not take into account backports to stable branches.***
+
+| Kernel Version | Host                         | Guest
+|----------------|------------------------------|--------
+| 4.6            |  Raw CPU table entry         |
+| 4.7            |  Radix MMU                   |
+| 4.8            |  PMU Support                 |
+| 4.9            |                              |
+| 4.10           |                              |
+| 4.11           |                              | Architected CPU table entry
