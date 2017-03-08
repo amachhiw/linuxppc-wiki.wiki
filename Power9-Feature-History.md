@@ -10,5 +10,6 @@ Matrix of notable Power9-related features and which kernel version they were int
 | 4.9            |                              |
 | 4.10           |                              |
 | 4.11           |                              | P9 mode (non-compat), Architected CPU table entry<sup>1</sup>
+| 4.12           |                              | PMU fixes.
 
 [1]: Boot properly on PowerVM.
