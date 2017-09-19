@@ -40,7 +40,11 @@ endian you're building for it differs slightly.
 
 ### For Little Endian
 
-With Ubuntu or Fedora:
+On Fedora:
+
+    export CROSS_COMPILE=powerpc64-linux-gnu-
+
+On Ubuntu:
 
     export CROSS_COMPILE=powerpc64le-linux-gnu-
 
