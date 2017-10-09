@@ -4,17 +4,11 @@
 
 If you're not lucky enough to have a powerpc laptop, you can build with a cross compiler.
 
-Some distros ship a cross toolchain.
+Some distros ship a cross toolchain, otherwise you can use a tarball.
 
-On Fedora you can install the required toolchain with:
+### Any distro
 
-    sudo dnf install gcc-c++-powerpc64-linux-gnu binutils-powerpc64-linux-gnu gcc-powerpc64-linux-gnu
-
-On Ubuntu use:
-
-    sudo apt-get install gcc-powerpc64le-linux-gnu gcc-powerpc-linux-gnu libc-dev-powerpc-cross libc-dev-ppc64el-cross
-
-Otherwise you can use the toolchains helpfully provided by [free-electrons](http://toolchains.free-electrons.com/).
+You can use the toolchains helpfully provided by [free-electrons](http://toolchains.free-electrons.com/).
 
     cd /tmp
     wget http://toolchains.free-electrons.com/downloads/releases/toolchains/powerpc64le-power8/tarballs/powerpc64le-power8--glibc--bleeding-edge-2017.05-toolchains-1-1.tar.bz2
@@ -23,6 +17,39 @@ Otherwise you can use the toolchains helpfully provided by [free-electrons](http
     wget http://toolchains.free-electrons.com/downloads/releases/toolchains/powerpc64-power8/tarballs/powerpc64-power8--glibc--bleeding-edge-2017.05-toolchains-1-1.tar.bz2
     tar -xf powerpc64-power8--glibc--bleeding-edge-2017.05-toolchains-1-1.tar.bz2
 
+Then for little endian:
+
+    export CROSS_COMPILE=/tmp/powerpc64le-power8--glibc--bleeding-edge/bin/powerpc64le-linux-
+
+or for big endian:
+
+    export CROSS_COMPILE=/tmp/powerpc64-power8--glibc--bleeding-edge/bin/powerpc64-linux-
+
+### Ubuntu
+
+Install the cross-toolchain with:
+
+    sudo apt-get install gcc-powerpc64le-linux-gnu gcc-powerpc-linux-gnu libc-dev-powerpc-cross libc-dev-ppc64el-cross
+
+If you don't already have them installed, you also need `make gcc bc`.
+
+Then for little endian:
+
+    export CROSS_COMPILE=powerpc64le-linux-gnu-
+
+or for big endian:
+
+    export CROSS_COMPILE=powerpc-linux-gnu-
+
+### Fedora
+
+Install the cross-toolchain with:
+
+    sudo dnf install gcc-c++-powerpc64-linux-gnu binutils-powerpc64-linux-gnu gcc-powerpc64-linux-gnu
+
+Then for both endians:
+
+    export CROSS_COMPILE=powerpc64-linux-gnu-
 
 ## Building
 
@@ -35,44 +62,22 @@ To set the architecture use:
 
     export ARCH=powerpc
 
-Then set the cross compiler. Depending on which one you're using, and which
-endian you're building for it differs slightly.
+We also need to set the cross compiler. Depending on which one you're using, and
+which endian you're building for it differs slightly. If you followed the
+instructions above to install a toolchain, you've already done it by setting `CROSS_COMPILE`. If you
+didn't follow the instructions above then you'll have to set `CROSS_COMPILE` to
+the path of your cross compiler.
 
-### For Little Endian
-
-On Fedora:
-
-    export CROSS_COMPILE=powerpc64-linux-gnu-
-
-On Ubuntu:
-
-    export CROSS_COMPILE=powerpc64le-linux-gnu-
-
-With the free-electrons toolchain:
-
-    export CROSS_COMPILE=/tmp/powerpc64le-power8--glibc--bleeding-edge/bin/powerpc64le-linux-
-
-Then you can build the kernel with:
+Then you can build the kernel for little endian with:
 
     make powernv_defconfig        # or pseries_le_defconfig, or ppc64le_defconfig
-    make                          # for a faster build add: -j $(nproc)
+    make
 
+Or for big endian with:
 
-### For Big Endian
+    make ppc64_defconfig        # or pseries_defconfig, pmac32_defconfig etc.
+    make
 
-On Fedora:
+For a faster build use:
 
-    export CROSS_COMPILE=powerpc64-linux-gnu-
-
-On Ubuntu:
-
-    export CROSS_COMPILE=powerpc-linux-gnu-
-
-With the free-electrons toolchain:
-
-    export CROSS_COMPILE=/tmp/powerpc64-power8--glibc--bleeding-edge/bin/powerpc64-linux-
-
-Then build the kernel with:
-
-    make ppc64_defconfig        # or pseries_defconfig etc.
-    make                        # for a faster build add: -j $(nproc)
+    make -j $(nproc)
