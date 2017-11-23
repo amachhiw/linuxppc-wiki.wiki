@@ -11,5 +11,9 @@ Matrix of notable Power9-related features and which kernel version they were int
 | 4.10           |                              |
 | 4.11           |                              | P9 mode (non-compat), Architected CPU table entry<sup>1</sup>
 | 4.12           |                              | PMU fixes. DD1 idle fixes.
+| 4.13           |                              | 
+| 4.14           | IMC PMU. Page fault rework. Idle in virtual mode. VAS. P9 scheduler topology.                          | 
+| 4.15           | Vector CI workarounds. TM no suspend. | 
+
 
 [1]: Boot properly on PowerVM.
