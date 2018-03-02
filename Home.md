@@ -1,4 +1,16 @@
 Welcome to the linuxppc wiki!
 
+There's not much here yet, feel free to update/edit/add.
+
+We accept patches/questions/queries/advice at linuxppc-dev@lists.ozlabs.org.
+
+You can also file an issue in this repository, or on the [kernel.org bugzilla](https://bugzilla.kernel.org/buglist.cgi?component=PPC-64&list_id=978757&product=Platform%20Specific%2FHardware&resolution=---).
+
+There is a list of issues tagged "easy" [here](https://github.com/linuxppc/linux/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy).
+
+We track the status of patches using patchwork at the [ozlabs.org patchwork](http://patchwork.ozlabs.org/project/linuxppc-dev/list/).
+
+
+
 * [[How to build the kernel for powerpc|Building-powerpc-kernels]]
 * [[How to boot a powerpc kernel using Qemu|Booting-with-Qemu]]
