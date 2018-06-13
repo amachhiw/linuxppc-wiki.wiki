@@ -14,6 +14,9 @@ Matrix of notable Power9-related features and which kernel version they were int
 | 4.13           |                              | 
 | 4.14           | IMC PMU. Page fault rework. Idle in virtual mode. VAS. P9 scheduler topology.                          | 
 | 4.15           | Vector CI workarounds. TM no suspend. | 
+| 4.16           |                              |
+| 4.17           | DAWR disabled.               | DAWR disabled.
+
 
 
 [1]: Boot properly on PowerVM.
