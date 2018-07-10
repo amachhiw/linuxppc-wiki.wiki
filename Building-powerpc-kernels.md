@@ -8,7 +8,7 @@ Some distros ship a cross toolchain, otherwise you can use a tarball.
 
 ### Any distro
 
-You can use the toolchains helpfully provided by [free-electrons](http://toolchains.free-electrons.com/).
+You can use the toolchains helpfully provided by [bootlin](https://toolchains.bootlin.com/).
 
     cd /tmp
     wget http://toolchains.free-electrons.com/downloads/releases/toolchains/powerpc64le-power8/tarballs/powerpc64le-power8--glibc--bleeding-edge-2017.05-toolchains-1-1.tar.bz2
