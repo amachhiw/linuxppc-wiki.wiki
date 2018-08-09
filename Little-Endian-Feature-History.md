@@ -13,7 +13,7 @@ Matrix of notable little endian-related features and which kernel version they w
 | 4.10           | Bi-endian build w/out clean <sup>3</sup> |
 
 1. Kernel is able to switch to the endian it is compiled for on entry.
-2. The ability to configure the kernel to be built little endian - this essentially the epoch for LE.
+2. The ability to configure the kernel to be built little endian - this essentially the epoch for LE. Commit 7c105b63bd9887f10ec281b0020492e7c774d0fc.
 3. Ability to switch the endian of the build (via .config), without needing to `make clean`.
 
 
