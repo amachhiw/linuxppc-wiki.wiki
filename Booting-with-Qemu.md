@@ -39,4 +39,8 @@ machine		: CHRP IBM pSeries (emulated by qemu)
 
 Shutdown with `halt`.
 
+## PowerNV
 
+Newer Qemu versions can also run a powernv machine (simulation of bare metal):
+
+https://github.com/legoater/qemu/wiki/PowerNV
