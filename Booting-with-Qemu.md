@@ -14,6 +14,10 @@ For big endian:
 
     wget https://openpower.xyz/job/initramfs/job/buildroot-master/lastSuccessfulBuild/artifact/rootfs-be.cpio.xz
 
+There are also root disks built by Guenter Roeck available here:
+
+https://github.com/groeck/linux-build-test/tree/master/rootfs
+
 ## Running
 
     qemu-system-ppc64 -M pseries -m 1G -nographic -vga none -kernel vmlinux -initrd rootfs-le.cpio.xz 
