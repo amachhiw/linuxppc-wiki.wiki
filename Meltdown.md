@@ -1,5 +1,3 @@
-# Meltdown
-
 Some Power CPUs are affected by a variant of Meltdown.
 
 | CPU | Affected? | Mitigation |
@@ -26,7 +24,7 @@ Currently the possible types of flushes are:
  - Fallback flush (done in software).
 
 
-## Configurability
+# Configurability
 
 The RFI flush can be disabled at boot time by specifying either `no_rfi_flush` or `nopti` on the kernel command line.
 
