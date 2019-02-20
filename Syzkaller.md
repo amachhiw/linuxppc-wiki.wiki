@@ -28,6 +28,10 @@ qemu-system-ppc64 -m 2048 -smp 2 -net nic -net "user,host=10.0.2.10,hostfwd=tcp:
 
 Use `-snapshot` if you want to poke around without modifying the disk image.
 
+You may also be able to use a pre-built image from (not tested):
+ - [https://github.com/groeck/linux-build-test/tree/master/rootfs/ppc64](https://github.com/groeck/linux-build-test/tree/master/rootfs/ppc64)
+ - [https://openpower.xyz/job/initramfs/job/buildroot-master/lastSuccessfulBuild/](https://openpower.xyz/job/initramfs/job/buildroot-master/lastSuccessfulBuild/)
+
 # Setup
 
 On your host, you'll need to copy your Go workspace with syzkaller in it, your entire Linux tree (including all the object files, and the vmlinux), your rootfs.ext3 and SSH keys you created, and a config.
