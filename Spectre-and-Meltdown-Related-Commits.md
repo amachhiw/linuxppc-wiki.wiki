@@ -2,15 +2,22 @@ Commits that are related to mitigations for spectre and meltdown. If you notice 
 
 These are ordered oldest to newest.
 
+* [`191eccb15809`](https://git.kernel.org/torvalds/c/191eccb15809) `powerpc/pseries: Add H_GET_CPU_CHARACTERISTICS flags & wrapper`
+* [`50e51c13b382`](https://git.kernel.org/torvalds/c/50e51c13b382) `powerpc/64: Add macros for annotating the destination of rfid/hrfid`
+* [`222f20f14062`](https://git.kernel.org/torvalds/c/222f20f14062) `powerpc/64s: Simple RFI macro conversions`
+* [`b8e90cb7bc04`](https://git.kernel.org/torvalds/c/b8e90cb7bc04) `powerpc/64: Convert the syscall exit path to use RFI_TO_USER/KERNEL`
+* [`a08f828cf47e`](https://git.kernel.org/torvalds/c/a08f828cf47e) `powerpc/64: Convert fast_exception_return to use RFI_TO_USER/KERNEL`
 * [`aa8a5e0062ac`](https://git.kernel.org/torvalds/c/aa8a5e0062ac) `powerpc/64s: Add support for RFI flush of L1-D cache`
 * [`bc9c9304a454`](https://git.kernel.org/torvalds/c/bc9c9304a454) `powerpc/64s: Support disabling RFI flush with no_rfi_flush and nopti`
 * [`8989d56878a7`](https://git.kernel.org/torvalds/c/8989d56878a7) `powerpc/pseries: Query hypervisor for RFI flush settings`
 * [`6e032b350cd1`](https://git.kernel.org/torvalds/c/6e032b350cd1) `powerpc/powernv: Check device-tree for RFI flush settings`
 * [`fd6e440f20b1`](https://git.kernel.org/torvalds/c/fd6e440f20b1) `powerpc/64s: Wire up cpu_show_meltdown()`
 * [`236003e6b544`](https://git.kernel.org/torvalds/c/236003e6b544) `powerpc/64s: Allow control of RFI flush via debugfs`
+* [`1b689a95ce74`](https://git.kernel.org/torvalds/c/1b689a95ce74) `powerpc/pseries: include linux/types.h in asm/hvcall.h`
 * [`252eb55816a6`](https://git.kernel.org/torvalds/c/252eb55816a6) `powerpc: Fix boot on BOOK3S_32 with CONFIG_STRICT_KERNEL_RWX` (not required on v4.14 or earlier unless `95902e6c8864` is present)
 * [`8cf4c05712f0`](https://git.kernel.org/torvalds/c/8cf4c05712f0) `powerpc/lib/code-patching: refactor patch_instruction()` (as above)
 * [`8183d99f4a22`](https://git.kernel.org/torvalds/c/8183d99f4a22) `powerpc/lib/feature-fixups: use raw_patch_instruction()` (as above)
+* [`274920a3ecd5`](https://git.kernel.org/torvalds/c/274920a3ecd5) `powerpc/xmon: Add RFI flush related fields to paca dump`
 * [`bdcb1aefc5b3`](https://git.kernel.org/torvalds/c/bdcb1aefc5b3) `powerpc/64s: Improve RFI L1-D cache flush fallback`
 * [`582605a429e2`](https://git.kernel.org/torvalds/c/582605a429e2) `powerpc/pseries: Support firmware disable of RFI flush`
 * [`eb0a2d2620ae`](https://git.kernel.org/torvalds/c/eb0a2d2620ae) `powerpc/powernv: Support firmware disable of RFI flush`
@@ -18,6 +25,7 @@ These are ordered oldest to newest.
 * [`abf110f3e1ce`](https://git.kernel.org/torvalds/c/abf110f3e1ce) `powerpc/rfi-flush: Make it possible to call setup_rfi_flush() again`
 * [`84749a58b6e3`](https://git.kernel.org/torvalds/c/84749a58b6e3) `powerpc/rfi-flush: Always enable fallback flush on pseries`
 * [`0063d61ccfc0`](https://git.kernel.org/torvalds/c/0063d61ccfc0) `powerpc/rfi-flush: Differentiate enabled and patched flush types`
+* [`c4bc36628d7f`](https://git.kernel.org/torvalds/c/c4bc36628d7f) `powerpc/pseries: Add new H_GET_CPU_CHARACTERISTICS flags`
 * [`921bc6cf807c`](https://git.kernel.org/torvalds/c/921bc6cf807c) `powerpc/rfi-flush: Call setup_rfi_flush() after LPM migration`
 * [`9a868f634349`](https://git.kernel.org/torvalds/c/9a868f634349) `powerpc: Add security feature flags for Spectre/Meltdown`
 * [`f636c14790ea`](https://git.kernel.org/torvalds/c/f636c14790ea) `powerpc/pseries: Set or clear security feature flags`
@@ -35,6 +43,7 @@ These are ordered oldest to newest.
 * [`cad0e39023b4`](https://git.kernel.org/torvalds/c/cad0e39023b4) `powerpc/lib: Fix the feature fixup tests to actually work`
 * [`6158faed7c80`](https://git.kernel.org/torvalds/c/6158faed7c80) `powerpc/lib: Add alt patching test of branching past the last instruction`
 * [`a048a07d7f45`](https://git.kernel.org/torvalds/c/a048a07d7f45) `powerpc/64s: Add support for a store forwarding barrier at kernel entry/exit`
+* [`a6b3964ad71a`](https://git.kernel.org/torvalds/c/a6b3964ad71a) `powerpc/64s: Add barrier_nospec`
 * [`2eea7f067f49`](https://git.kernel.org/torvalds/c/2eea7f067f49) `powerpc/64s: Add support for ori barrier_nospec patching`
 * [`815069ca57c1`](https://git.kernel.org/torvalds/c/815069ca57c1) `powerpc/64s: Patch barrier_nospec in modules`
 * [`cb3d6759a93c`](https://git.kernel.org/torvalds/c/cb3d6759a93c) `powerpc/64s: Enable barrier_nospec based on firmware settings`
