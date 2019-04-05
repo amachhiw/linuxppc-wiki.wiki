@@ -72,3 +72,48 @@ These are ordered oldest to newest.
 * [`10c5e83afd4a`](https://git.kernel.org/torvalds/c/10c5e83afd4a) `powerpc/fsl: Flush the branch predictor at each kernel entry (64bit)`
 * [`dfa88658fb05`](https://git.kernel.org/torvalds/c/dfa88658fb05) `powerpc/fsl: Update Spectre v2 reporting`
 * [`92edf8df0ff2`](https://git.kernel.org/torvalds/c/92edf8df0ff2) `powerpc/security: Fix spectre_v2 reporting`
+
+The files touched are:
+
+```
+arch/powerpc/include/asm/asm-prototypes.h
+arch/powerpc/include/asm/barrier.h
+arch/powerpc/include/asm/code-patching-asm.h
+arch/powerpc/include/asm/code-patching.h
+arch/powerpc/include/asm/exception-64e.h
+arch/powerpc/include/asm/exception-64s.h
+arch/powerpc/include/asm/feature-fixups.h
+arch/powerpc/include/asm/hvcall.h
+arch/powerpc/include/asm/paca.h
+arch/powerpc/include/asm/plpar_wrappers.h
+arch/powerpc/include/asm/security_features.h
+arch/powerpc/include/asm/setup.h
+arch/powerpc/Kconfig
+arch/powerpc/kernel/asm-offsets.c
+arch/powerpc/kernel/entry_64.S
+arch/powerpc/kernel/exceptions-64e.S
+arch/powerpc/kernel/exceptions-64s.S
+arch/powerpc/kernel/Makefile
+arch/powerpc/kernel/module.c
+arch/powerpc/kernel/security.c
+arch/powerpc/kernel/setup_64.c
+arch/powerpc/kernel/setup-common.c
+arch/powerpc/kernel/vmlinux.lds.S
+arch/powerpc/kvm/book3s_hv_rmhandlers.S
+arch/powerpc/kvm/book3s_rmhandlers.S
+arch/powerpc/kvm/book3s_segment.S
+arch/powerpc/lib/code-patching.c
+arch/powerpc/lib/feature-fixups.c
+arch/powerpc/lib/feature-fixups-test.S
+arch/powerpc/mm/mem.c
+arch/powerpc/mm/tlb_low_64e.S
+arch/powerpc/platforms/powernv/setup.c
+arch/powerpc/platforms/pseries/mobility.c
+arch/powerpc/platforms/pseries/pseries.h
+arch/powerpc/platforms/pseries/setup.c
+arch/powerpc/xmon/xmon.c
+Documentation/ABI/testing/sysfs-devices-system-cpu
+drivers/base/cpu.c
+drivers/base/Kconfig
+include/linux/cpu.h
+```
