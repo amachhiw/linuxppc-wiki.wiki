@@ -2,6 +2,9 @@ Commits that are related to mitigations for spectre and meltdown. If you notice 
 
 These are ordered oldest to newest.
 
+* [`87590ce6e373`](https://git.kernel.org/torvalds/c/87590ce6e373) `sysfs/cpu: Add vulnerability folder`
+* [`9ecccfaa7cb5`](https://git.kernel.org/torvalds/c/9ecccfaa7cb5) `sysfs/cpu: Fix typos in vulnerability documentation`
+* [`c456442cd3a5`](https://git.kernel.org/torvalds/c/c456442cd3a5) `x86/bugs: Expose /sys/../spec_store_bypass` (non-x86 portions only)
 * [`191eccb15809`](https://git.kernel.org/torvalds/c/191eccb15809) `powerpc/pseries: Add H_GET_CPU_CHARACTERISTICS flags & wrapper`
 * [`50e51c13b382`](https://git.kernel.org/torvalds/c/50e51c13b382) `powerpc/64: Add macros for annotating the destination of rfid/hrfid`
 * [`222f20f14062`](https://git.kernel.org/torvalds/c/222f20f14062) `powerpc/64s: Simple RFI macro conversions`
