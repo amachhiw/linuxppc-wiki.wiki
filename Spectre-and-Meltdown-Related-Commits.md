@@ -57,6 +57,7 @@ These are ordered oldest to newest.
 * [`406d2b6ae342`](https://git.kernel.org/torvalds/c/406d2b6ae342) `powerpc/64: Make meltdown reporting Book3S 64 specific`
 * [`ebcd1bfc33c7`](https://git.kernel.org/torvalds/c/ebcd1bfc33c7) `powerpc/fsl: Add barrier_nospec implementation for NXP PowerPC Book3E`
 * [`06d0bbc6d0f5`](https://git.kernel.org/torvalds/c/06d0bbc6d0f5) `powerpc/asm: Add a patch_site macro & helpers for patching instructions`
+* [`dc8c6cce9a26`](https://git.kernel.org/torvalds/c/dc8c6cce9a26) `powerpc/64s: Add new security feature flags for count cache flush`
 * [`ee13cb249fab`](https://git.kernel.org/torvalds/c/ee13cb249fab) `powerpc/64s: Add support for software count cache flush`
 * [`ba72dc171954`](https://git.kernel.org/torvalds/c/ba72dc171954) `powerpc/pseries: Query hypervisor for count cache flush settings`
 * [`99d54754d3d5`](https://git.kernel.org/torvalds/c/99d54754d3d5) `powerpc/powernv: Query firmware for count cache flush settings`
