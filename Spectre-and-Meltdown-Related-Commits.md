@@ -8,8 +8,9 @@ These are ordered oldest to newest.
 * [`6e032b350cd1`](https://git.kernel.org/torvalds/c/6e032b350cd1) `powerpc/powernv: Check device-tree for RFI flush settings`
 * [`fd6e440f20b1`](https://git.kernel.org/torvalds/c/fd6e440f20b1) `powerpc/64s: Wire up cpu_show_meltdown()`
 * [`236003e6b544`](https://git.kernel.org/torvalds/c/236003e6b544) `powerpc/64s: Allow control of RFI flush via debugfs`
-* [`8cf4c05712f0`](https://git.kernel.org/torvalds/c/8cf4c05712f0) `powerpc/lib/code-patching: refactor patch_instruction()`
-* [`8183d99f4a22`](https://git.kernel.org/torvalds/c/8183d99f4a22) `powerpc/lib/feature-fixups: use raw_patch_instruction()`
+* [`252eb55816a6`](https://git.kernel.org/torvalds/c/252eb55816a6) `powerpc: Fix boot on BOOK3S_32 with CONFIG_STRICT_KERNEL_RWX` (not required on v4.14 or earlier unless `95902e6c8864` is present)
+* [`8cf4c05712f0`](https://git.kernel.org/torvalds/c/8cf4c05712f0) `powerpc/lib/code-patching: refactor patch_instruction()` (as above)
+* [`8183d99f4a22`](https://git.kernel.org/torvalds/c/8183d99f4a22) `powerpc/lib/feature-fixups: use raw_patch_instruction()` (as above)
 * [`bdcb1aefc5b3`](https://git.kernel.org/torvalds/c/bdcb1aefc5b3) `powerpc/64s: Improve RFI L1-D cache flush fallback`
 * [`582605a429e2`](https://git.kernel.org/torvalds/c/582605a429e2) `powerpc/pseries: Support firmware disable of RFI flush`
 * [`eb0a2d2620ae`](https://git.kernel.org/torvalds/c/eb0a2d2620ae) `powerpc/powernv: Support firmware disable of RFI flush`
