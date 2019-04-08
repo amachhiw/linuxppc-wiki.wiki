@@ -43,8 +43,6 @@ These are ordered oldest to newest.
 * [`e7347a86830f`](https://git.kernel.org/torvalds/c/e7347a86830f) `powerpc: Move default security feature flags`
 * [`6232774f1599`](https://git.kernel.org/torvalds/c/6232774f1599) `powerpc/pseries: Restore default security feature flags on setup`
 * [`501a78cbc17c`](https://git.kernel.org/torvalds/c/501a78cbc17c) `powerpc/64s: Fix section mismatch warnings from setup_rfi_flush()`
-* [`cad0e39023b4`](https://git.kernel.org/torvalds/c/cad0e39023b4) `powerpc/lib: Fix the feature fixup tests to actually work`
-* [`6158faed7c80`](https://git.kernel.org/torvalds/c/6158faed7c80) `powerpc/lib: Add alt patching test of branching past the last instruction`
 * [`a048a07d7f45`](https://git.kernel.org/torvalds/c/a048a07d7f45) `powerpc/64s: Add support for a store forwarding barrier at kernel entry/exit`
 * [`a6b3964ad71a`](https://git.kernel.org/torvalds/c/a6b3964ad71a) `powerpc/64s: Add barrier_nospec`
 * [`2eea7f067f49`](https://git.kernel.org/torvalds/c/2eea7f067f49) `powerpc/64s: Add support for ori barrier_nospec patching`
