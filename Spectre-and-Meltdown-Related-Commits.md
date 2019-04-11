@@ -48,6 +48,7 @@ These are ordered oldest to newest.
 * [`2eea7f067f49`](https://git.kernel.org/torvalds/c/2eea7f067f49) `powerpc/64s: Add support for ori barrier_nospec patching`
 * [`815069ca57c1`](https://git.kernel.org/torvalds/c/815069ca57c1) `powerpc/64s: Patch barrier_nospec in modules`
 * [`cb3d6759a93c`](https://git.kernel.org/torvalds/c/cb3d6759a93c) `powerpc/64s: Enable barrier_nospec based on firmware settings`
+* [`ddf35cf3764b`](https://git.kernel.org/torvalds/c/ddf35cf3764b) `powerpc: Use barrier_nospec in copy_from_user()`
 * [`51973a815c6b`](https://git.kernel.org/torvalds/c/51973a815c6b) `powerpc/64: Use barrier_nospec in syscall entry`
 * [`a377514519b9`](https://git.kernel.org/torvalds/c/a377514519b9) `powerpc/64s: Enhance the information in cpu_show_spectre_v1()`
 * [`6d44acae1937`](https://git.kernel.org/torvalds/c/6d44acae1937) `powerpc64s: Show ori31 availability in spectre_v1 sysfs file not v2`
