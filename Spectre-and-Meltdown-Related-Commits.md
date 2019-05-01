@@ -66,10 +66,12 @@ These are ordered oldest to newest.
 * [`51c3c62b58b3`](https://git.kernel.org/torvalds/c/51c3c62b58b3) `powerpc: Avoid code patching freed init sections`
 * [`b45ba4a51cde`](https://git.kernel.org/torvalds/c/b45ba4a51cde) `powerpc/lib: fix book3s/32 boot failure due to code patching`
 * [`76a5eaa38b15`](https://git.kernel.org/torvalds/c/76a5eaa38b15) `powerpc/fsl: Add infrastructure to fixup branch predictor flush`
+* [`1cbf8990d79f`](https://git.kernel.org/torvalds/c/1cbf8990d79f) `powerpc/fsl: Add macro to flush the branch predictor`
 * [`7d8bad99ba5a`](https://git.kernel.org/torvalds/c/7d8bad99ba5a) `powerpc/fsl: Fix spectre_v2 mitigations reporting`
 * [`f633a8ad636e`](https://git.kernel.org/torvalds/c/f633a8ad636e) `powerpc/fsl: Add nospectre_v2 command line argument`
 * [`10c5e83afd4a`](https://git.kernel.org/torvalds/c/10c5e83afd4a) `powerpc/fsl: Flush the branch predictor at each kernel entry (64bit)`
 * [`dfa88658fb05`](https://git.kernel.org/torvalds/c/dfa88658fb05) `powerpc/fsl: Update Spectre v2 reporting`
+* [`27da80719ef1`](https://git.kernel.org/torvalds/c/27da80719ef1) `powerpc/fsl: Fix the flush of branch predictor.`
 * [`92edf8df0ff2`](https://git.kernel.org/torvalds/c/92edf8df0ff2) `powerpc/security: Fix spectre_v2 reporting`
 
 The files touched are:
@@ -85,6 +87,7 @@ arch/powerpc/include/asm/feature-fixups.h
 arch/powerpc/include/asm/hvcall.h
 arch/powerpc/include/asm/paca.h
 arch/powerpc/include/asm/plpar_wrappers.h
+arch/powerpc/include/asm/ppc_asm.h
 arch/powerpc/include/asm/security_features.h
 arch/powerpc/include/asm/setup.h
 arch/powerpc/Kconfig
