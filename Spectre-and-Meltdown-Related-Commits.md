@@ -58,6 +58,8 @@ These are ordered oldest to newest.
 * [`af375eefbfb2`](https://git.kernel.org/torvalds/c/af375eefbfb2) `powerpc/64: Call setup_barrier_nospec() from setup_arch()`
 * [`406d2b6ae342`](https://git.kernel.org/torvalds/c/406d2b6ae342) `powerpc/64: Make meltdown reporting Book3S 64 specific`
 * [`ebcd1bfc33c7`](https://git.kernel.org/torvalds/c/ebcd1bfc33c7) `powerpc/fsl: Add barrier_nospec implementation for NXP PowerPC Book3E`
+* [`c28218d4abbf`](https://git.kernel.org/torvalds/c/c28218d4abbf) `powerpc/fsl: Sanitize the syscall table for NXP PowerPC 32 bit platforms`
+* [`26cb1f36c43e`](https://git.kernel.org/torvalds/c/26cb1f36c43e) `Documentation: Add nospectre_v1 parameter`
 * [`06d0bbc6d0f5`](https://git.kernel.org/torvalds/c/06d0bbc6d0f5) `powerpc/asm: Add a patch_site macro & helpers for patching instructions`
 * [`dc8c6cce9a26`](https://git.kernel.org/torvalds/c/dc8c6cce9a26) `powerpc/64s: Add new security feature flags for count cache flush`
 * [`ee13cb249fab`](https://git.kernel.org/torvalds/c/ee13cb249fab) `powerpc/64s: Add support for software count cache flush`
@@ -71,6 +73,7 @@ These are ordered oldest to newest.
 * [`f633a8ad636e`](https://git.kernel.org/torvalds/c/f633a8ad636e) `powerpc/fsl: Add nospectre_v2 command line argument`
 * [`10c5e83afd4a`](https://git.kernel.org/torvalds/c/10c5e83afd4a) `powerpc/fsl: Flush the branch predictor at each kernel entry (64bit)`
 * [`dfa88658fb05`](https://git.kernel.org/torvalds/c/dfa88658fb05) `powerpc/fsl: Update Spectre v2 reporting`
+* [`e59f5bd759b7`](https://git.kernel.org/torvalds/c/e59f5bd759b7) `powerpc/fsl: Add FSL_PPC_BOOK3E as supported arch for nospectre_v2 boot arg`
 * [`27da80719ef1`](https://git.kernel.org/torvalds/c/27da80719ef1) `powerpc/fsl: Fix the flush of branch predictor.`
 * [`92edf8df0ff2`](https://git.kernel.org/torvalds/c/92edf8df0ff2) `powerpc/security: Fix spectre_v2 reporting`
 
@@ -92,6 +95,7 @@ arch/powerpc/include/asm/security_features.h
 arch/powerpc/include/asm/setup.h
 arch/powerpc/Kconfig
 arch/powerpc/kernel/asm-offsets.c
+arch/powerpc/kernel/entry_32.S
 arch/powerpc/kernel/entry_64.S
 arch/powerpc/kernel/exceptions-64e.S
 arch/powerpc/kernel/exceptions-64s.S
@@ -114,6 +118,7 @@ arch/powerpc/platforms/pseries/mobility.c
 arch/powerpc/platforms/pseries/pseries.h
 arch/powerpc/platforms/pseries/setup.c
 arch/powerpc/xmon/xmon.c
+Documentation/admin-guide/kernel-parameters.txt
 Documentation/ABI/testing/sysfs-devices-system-cpu
 drivers/base/cpu.c
 drivers/base/Kconfig
