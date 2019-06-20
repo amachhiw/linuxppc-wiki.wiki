@@ -9,6 +9,7 @@ See also the [upstream wiki](https://kernsec.org/wiki/index.php/Kernel_Self_Prot
  - Implement KASLR
  - expand use of __ro_after_init
  - Add stack-frame walking to usercopy implementations
+ - Support `no-map` on reserved memory ranges, so that we don't map firmware allocations that we don't need to.
 
 ## Done
  - v4.20: Stack protector with per-task canary
