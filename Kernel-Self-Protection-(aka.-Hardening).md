@@ -13,3 +13,7 @@ See also the [upstream wiki](https://kernsec.org/wiki/index.php/Kernel_Self_Prot
 ## Done
  - v4.20: Stack protector with per-task canary
  - v5.1: Split thread_info off of kernel stack (CONFIG_THREAD_INFO_IN_TASK) (See [#188](/linuxppc/issues/issues/188))
+ - v5.2: KUAP - access to userspace by kernel restricted to get/put_user() etc.
+   - Done for Power9 Radix MMU & some 32-bit configs.
+ - v5.2: KUEP - execute of userspace by kernel blocked.
+   - Done for Power9 Radix MMU & some 32-bit configs.
