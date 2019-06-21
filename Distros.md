@@ -18,7 +18,7 @@
 
 
 Unofficial / Unsupported / EOL
-==============================
+---
 
 | Name | Arch | Version |
 | --- | --- | --- |
