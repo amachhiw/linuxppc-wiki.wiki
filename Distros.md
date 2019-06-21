@@ -1,3 +1,6 @@
+Distros with powerpc support
+---
+
 | Name            | Arch    | Version  | EOL | Link |
 | --- | --- | --- | --- | --- |
 | Ubuntu 16.04    | ppc64le | [v4.4.0](https://kernel.ubuntu.com/git/ubuntu/ubuntu-xenial.git/)     | April 2021 | [More info](https://wiki.ubuntu.com/Releases) |
@@ -16,7 +19,6 @@
 | SLE 15          | ppc64le | [v4.12.y](https://kernel.opensuse.org/cgit/kernel/log/?h=SLE15)       |            | [More info](https://wiki.microfocus.com/index.php/SUSE/SLES/Kernel_versions#SUSE_Linux_Enterprise_Server_15) |
 | SLE 15 SP1      | ppc64le | [v4.12.y](https://kernel.opensuse.org/cgit/kernel/log/?h=SLE15-SP1)   |            | [More info](https://wiki.microfocus.com/index.php/SUSE/SLES/Kernel_versions#SUSE_Linux_Enterprise_Server_15) |
 
-
 Unofficial / Unsupported / EOL
 ---
 
@@ -25,3 +27,12 @@ Unofficial / Unsupported / EOL
 | Void PPC  | ppc64   | Rolling, currently [v5.1](https://github.com/void-power/void-packages/tree/master/srcpkgs/linux5.1) |
 | Void PPC  | ppc64le | Rolling, currently [v5.1](https://github.com/void-power/void-packages/tree/master/srcpkgs/linux5.1) |
 | Fedora 28 | ppc64   | [v5.0.y](https://src.fedoraproject.org/rpms/kernel/commits/f28) |
+
+
+Other kernel versions in use
+---
+
+| Arch | Version |
+| --- | --- |
+| ppc64le | v4.14.y |
+| ppc64le | v4.15 |
