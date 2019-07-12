@@ -4,7 +4,7 @@ Matrix of notable Power9-related features and which kernel version they were int
 
 | Kernel Version | Host                         | Guest
 |----------------|------------------------------|--------
-| 4.6            |  Raw CPU table entry         |
+| 4.6            |  [Raw CPU table entry](https://git.kernel.org/torvalds/c/c3ab300ea555)  |
 | 4.7            |  Radix MMU                   |
 | 4.8            |  PMU Support                 |
 | 4.9            |                              |
