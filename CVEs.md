@@ -1,0 +1,22 @@
+Linux for powerpc specific CVEs we're aware of.
+
+| CVE | Title | Since | Fixed in |
+|-----|-------|-------|----------|
+| [CVE-2019-15031](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-15031)     | Data leak with FP/VMX  triggerable by interrupt in transaction | v4.15 | v5.3 |
+| [CVE-2019-15030](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-15030)     | Data leak with FP/VMX  triggerable by unavailable exception in transaction | v4.12 | v5.3 |
+| [CVE-2019-13648](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-13648)     | Kernel crash in TM handling triggerable by any local user | v3.9 | v5.3 |
+| [CVE-2019-12817](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-12817) [(details)](https://github.com/linuxppc/wiki/wiki/CVE-2019-12817) | Unrelated processes may be able to read/write to each other's virtual memory | v4.17 | v5.2 |
+| [CVE-2017-15306](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-15306)     | Fix oops when checking KVM_CAP_PPC_HTM | v4.8 | v4.14 |
+| [CVE-2017-1000255](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-1000255) | Kernel memory overwrite in transactional memory handling | v4.9 | v4.14 |
+
+
+
+
+
+
+
+
+
+
+
+
