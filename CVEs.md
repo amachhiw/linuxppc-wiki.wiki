@@ -8,10 +8,7 @@ Linux for powerpc specific CVEs we're aware of.
 | [CVE-2019-12817](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-12817) [(details)](https://github.com/linuxppc/wiki/wiki/CVE-2019-12817) | Unrelated processes may be able to read/write to each other's virtual memory | v4.17 | v5.2 |
 | [CVE-2017-15306](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-15306)     | Fix oops when checking KVM_CAP_PPC_HTM | v4.8 | v4.14 |
 | [CVE-2017-1000255](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-1000255) | Kernel memory overwrite in transactional memory handling | v4.9 | v4.14 |
-
-
-
-
+| [CVE-2016-5412](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-5412) | Infinite loop via H_CEDE hypercall when running under hypervisor-mode | ? | v3.15 |
 
 
 
