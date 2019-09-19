@@ -4,7 +4,7 @@ Some Power CPUs are affected by a variant of Meltdown.
 |-----|-----------|------------|
 | Power 7 | Yes | RFI flush of L1 |
 | Power 8 | Yes | RFI flush of L1 |
-| Power 9 | Yes | RFI flush of L1 |
+| Power 9 | Yes | RFI flush of L1 and L1D made private per thread |
 | G5 | ? | ? |
 | PA6T | ? | ? |
 
