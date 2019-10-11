@@ -1,6 +1,6 @@
 Various notes on the status of kernel self protection items on powerpc.
 
-See also the [upstream wiki](https://kernsec.org/wiki/index.php/Kernel_Self_Protection_Project/Work).
+See also the [upstream wiki](https://kernsec.org/wiki/index.php/Kernel_Self_Protection_Project/Work) and [issue tracker](/kspp/linux/issues).
 
 ## TODO
  - Make STRICT_KERNEL_RWX compatible with RELOCATABLE and always enabled (See [#223](/linuxppc/issues/issues/223))
