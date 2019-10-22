@@ -26,13 +26,13 @@ It was and remains the value returned by `uname -m` for 64-bit **big endian** ma
 
 The name `powernv` refers to a specific platform within the kernel tree, `arch/powerpc/platforms/powernv`. A platform is a collection of code to deal with the firmware, devices and so on found on a particular type of machine.
 
-The name `powernv` stands for `power non-virtualised` and is meant to differentiate it from the `pseries` platform, which is always para-virtualised and assumes the presence of a hypervisor. In contrast the `powernv` platform can run "bare metal", ie. without a hypervisor (or with KVM **as** the hypervisor).
+The name `powernv` stands for `power non-virtualised` and is meant to differentiate it from the `pseries` platform, which is always para-virtualised and assumes the presence of a hypervisor. In contrast the `powernv` platform can run "bare metal", ie. without a hypervisor. In fact when KVM is enabled a `powernv` machine can be a hypervisor for guests running Linux or other operating systems.
 
 The `powernv` platform does more or less assume the presence of `skiboot` aka `OPAL/opal`, which is the open source low level firmware written by IBM. However both Linux and skiboot run with the same privilege, so Linux is in full control of the machine.
 
-## powervm
+## PowerVM
 
-Easily confused with `powernv` is `powervm`, usually written `PowerVM`. This is the name for IBM's [proprietary hypervisor](https://en.wikipedia.org/wiki/PowerVM), which runs on some Power systems sold by IBM.
+Easily confused with `powernv` is `PowerVM`. This is the name for IBM's [proprietary hypervisor](https://en.wikipedia.org/wiki/PowerVM), which runs on some Power systems sold by IBM.
 
 When Linux runs on `PowerVM` it uses the `pseries` platform code, which uses the `PAPR` para-virtualised kernel/hypervisor API.
 
