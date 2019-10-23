@@ -36,6 +36,12 @@ Easily confused with `powernv` is `PowerVM`. This is the name for IBM's [proprie
 
 When Linux runs on `PowerVM` it uses the `pseries` platform code, which uses the `PAPR` para-virtualised kernel/hypervisor API.
 
+## Power
+
+The ISA (Instruction Set Architecture) is called the `Power ISA`, since version 2.03 in 2006.
+
+People also use `Power` as a general term for the architecture, the CPUs (`Power9`) and so on.
+
 ## POWER
 
 The name `POWER` refers to several things. It's the name of the [original instruction set architecture](https://en.wikipedia.org/wiki/IBM_POWER_instruction_set_architecture) (ISA) which was implemented by the [POWER and POWER2](https://en.wikipedia.org/wiki/IBM_POWER_microprocessors) CPUs.
@@ -44,7 +50,7 @@ It's also still the name used to refer to IBM CPUs, eg. POWER8, POWER9. Although
 
 ## PowerPC
 
-The name [`PowerPC`](https://en.wikipedia.org/wiki/PowerPC) refers to the ISA created by Apple, IBM and Motorola which succeeded the `POWER ISA`, up until it was renamed the `Power ISA` around 2006.
+The name [`PowerPC`](https://en.wikipedia.org/wiki/PowerPC) refers to the ISA created by Apple, IBM and Motorola which succeeded the `POWER ISA`, up until it was renamed the `Power ISA` in 2006.
 
 `PowerPC` is also used as a general or marketing term for systems using `PowerPC` or `Power ISA` CPUs, from many companies, including Apple, IBM, Motorola, P.A. Semi, Sony (PS3), Microsoft (xbox360) etc.
 
