@@ -12,6 +12,6 @@ We track the status of patches using patchwork at the [ozlabs.org patchwork](htt
 
 
 
-* [[How to build the kernel for powerpc|Building-powerpc-kernels]]
-* [[How to boot a powerpc kernel using Qemu|Booting-with-Qemu]]
-* [[How to test the kernel for powerpc using Travis CI|Testing-with-Travis]]
+* [[How to *build the kernel* for powerpc|Building-powerpc-kernels]]
+* [[How to boot a powerpc kernel using *QEMU*|Booting-with-Qemu]]
+* [[How to test the kernel for powerpc using *Travis CI*|Testing-with-Travis]]
