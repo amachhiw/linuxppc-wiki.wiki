@@ -44,3 +44,22 @@ Shutdown with `halt`.
 Newer Qemu versions can also run a powernv machine (simulation of bare metal):
 
 https://github.com/legoater/qemu/wiki/PowerNV
+
+## KVM issues
+
+If you're using KVM, and see:
+
+```
+ioctl(KVM_CREATE_VM) failed: 22 Invalid argument
+qemu-system-ppc64: failed to initialize KVM: Invalid argument
+```
+
+then you're probably missing the correct KVM backend (`kvm_hv`/`kvm_pr`).
+
+If you get ENODEV when trying to load the KVM backend:
+
+```
+modprobe: ERROR: could not insert 'kvm_hv': No such device
+```
+
+then your CPU isn't supported by your current kernel. (Note that POWER9 is currently only supported as a KVM host when running in radix mode.)
