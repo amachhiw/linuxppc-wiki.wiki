@@ -4,3 +4,8 @@ Later [the `arch/ppc64` port](https://github.com/mpe/linux-fullhistory/commit/c3
 
 Other notable events:
 * [Initial pseries NUMA suport](https://github.com/mpe/linux-fullhistory/commit/68eb1b0e9bc286fe221a4813d96eae36e916b0a2)
+
+The ppc/ppc64 merge:
+* [Beginning of the merge](https://github.com/mpe/linux-fullhistory/commit/564ee7a5668e8b6d3b369fd807c75c77285c88d4) (2005), ie. first appearance of `arch/powerpc`.
+* [End of the ppc64 merge](https://github.com/mpe/linux-fullhistory/commit/8a5abdf80ecf3ad3fa052878778c7185c5911a53) (2005), ie. last occurence of `arch/ppc64`.
+* [End of the ppc merge](https://github.com/mpe/linux-fullhistory/commit/917f0af9e5a9ceecf9e72537fabb501254ba321d) (2008), ie. last occurence of `arch/ppc`.
