@@ -16,6 +16,8 @@ Matrix of notable Power9-related features and which kernel version they were int
 | 4.15           | Vector CI workarounds. TM no suspend. | 
 | 4.16           |                              |
 | 4.17           | DAWR disabled. Emulated TM (CPU_FTR_P9_TM_HV_ASSIST)  | DAWR disabled.
+| 4.18           |                              |
+| 4.19           | [DD1 Support Removed](https://git.kernel.org/torvalds/c/2bf1071a8d50928a4ae366bb3108833166c2b70c) | [DD1 Support Removed](https://git.kernel.org/torvalds/c/2bf1071a8d50928a4ae366bb3108833166c2b70c)                      
 
 
 [1]: Boot properly on PowerVM.
