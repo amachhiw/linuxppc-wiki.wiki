@@ -8,7 +8,7 @@ Matrix of notable Power9-related features and which kernel version they were int
 | 4.7            |  Radix MMU                   |
 | 4.8            |  PMU Support                 |
 | 4.9            |                              |
-| 4.10           |                              |
+| 4.10           |  [KVM Support](https://git.kernel.org/torvalds/c/ffcb09f27f46ea21305c7846de1fd3b76e4e6a6f)                          |
 | 4.11           |                              | P9 mode (non-compat), Architected CPU table entry<sup>1</sup>
 | 4.12           |                              | PMU fixes. DD1 idle fixes.
 | 4.13           |                              | 
