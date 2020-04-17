@@ -34,3 +34,8 @@ See [this email from Aneesh](https://lore.kernel.org/linuxppc-dev/87y318wp9r.fsf
 #define RADIX_PUD_INDEX_SIZE   9  // size: 8B <<  9 =  4KB, maps 2^9  x   1GB = 512GB
 #define RADIX_PGD_INDEX_SIZE  13  // size: 8B << 13 = 64KB, maps 2^13 x 512GB =   4PB
 ```
+
+8xx
+===
+
+Some details from Christophe: https://lore.kernel.org/linuxppc-dev/badfcf58-9fcb-6189-c9db-e8429f88799e@c-s.fr/
