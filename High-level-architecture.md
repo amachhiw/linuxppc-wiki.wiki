@@ -14,8 +14,8 @@ Some attempts to layout the main components found in Power systems and how they 
 |                    |                |                                                    |
 |                    |                +----------------------------------------------------+
 |                    |                   |                                      |
-|                    |                   | System calls, Interrupts             | HV Interrupts
-|                    |                   |                                      |
+|                    |                   | System calls, Interrupts             | Hypervisor
+|                    |                   |                                      | Interrupts
 |                    |                   v                                      |
 |--------------------|                +----------------------+                  |
 | Supervisor mode    |                |                      |                  |
