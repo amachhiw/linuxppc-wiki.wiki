@@ -80,14 +80,14 @@ Some attempts to layout the main components found in Power systems and how they 
 | HV=0 PR=1 S=1      |<---------------|                                                   |
 |                    |                |                                                   |
 |                    |                +---------------------------------------------------+
-|                    |                   |                                            |     
-|                    |                   | System calls, Interrupts        Hypervisor |     
-|                    |                   |                                 Interrupts |     
-|                    |                   v                                            |     
-|--------------------|                +----------------------+                        v     
-| Supervisor mode    |                |                      |                        |     
-| HV=0 PR=0 S=1      |  CPU           |  Linux (Supervisor)  |                        |     
-|                    |  instructions  |                      | Ultracalls             |     
+|                    |                   |                                            |
+|                    |                   | System calls, Interrupts        Hypervisor |
+|                    |                   |                                 Interrupts |
+|                    |                   v                                            |
+|--------------------|                +----------------------+                        v
+| Supervisor mode    |                |                      |                        |
+| HV=0 PR=0 S=1      |  CPU           |  Linux (Supervisor)  |                        |
+|                    |  instructions  |                      | Ultracalls             |
 |                    |<---------------|       pseries        |----->--------------o   |
 |                    |                |                      |                    |   |
 |                    |  Some          |         SVM          |                    |   |
@@ -110,15 +110,15 @@ Some attempts to layout the main components found in Power systems and how they 
 | Hypervisor user    |                                                        |   |   |
 | HV=1 PR=1 S=0      |                +---------+                             |   |   |
 |                    |  CPU           |         |  Unhandled hcalls           |   |   |
-|                    |  instructions  |  Qemu   |<~~~~~~~~~~~~~~~o            |   |   |
-|                    |<---------------|         |                $            |   |   |
-|                    |                +---------+                $            |   |   |
-|                    |                   |                       $            |   |   |
-|                    |                   | System calls          $            |   |   |
-|                    |                   | Interrupts            $            |   |   |
-|                    |                   v                       $            |   |   |
-|--------------------|                +--------------------------$-------+    |   |   |
-| Hypervisor mode    |                |                          $       |    |   |   |
+|                    |  instructions  |  Qemu   |<~-~-~-~-~-~-~-~o            |   |   |
+|                    |<---------------|         |                |            |   |   |
+|                    |                +---------+                ~            |   |   |
+|                    |                   |                       |            |   |   |
+|                    |                   | System calls          ~            |   |   |
+|                    |                   | Interrupts            |            |   |   |
+|                    |                   v                       ~            |   |   |
+|--------------------|                +--------------------------|-------+    |   |   |
+| Hypervisor mode    |                |                          |       |    |   |   |
 | HV=1 PR=0 S=0      |  CPU           |  Linux (Hypervisor)  +-------+   |    |   |   |
 |                    |  instructions  |                      |       |   |    |   |   |
 |                    |<---------------|  powernv             |  KVM  |   |    |   |   |
@@ -136,7 +136,7 @@ Some attempts to layout the main components found in Power systems and how they 
 |                    |<---------------|           |    |        | Interrupts  |   |   |
 |                    |                +-----------+    |        |             |   |   |
 |                    |                   |             |        |             |   |   |
-|                    |                   | Ultracalls  |        |             |   |   |                   
+|                    |                   | Ultracalls  |        |             |   |   |
 |                    |                   |             |        |             |   |   |
 |                    |                   |  Ultracalls |        |             |   |   |
 |                    |                   |             |        |             |   |   |
