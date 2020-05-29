@@ -1,6 +1,15 @@
-See [this email from Aneesh](https://lore.kernel.org/linuxppc-dev/87y318wp9r.fsf@linux.ibm.com), which refers to [this commit](https://git.kernel.org/torvalds/c/56eecdb912b536a4fa97fb5bfe5a940a54d79be6).
+# Real memory limits
+
+## 64-bit
+### Book3S
+
+https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4ffe713b7587b14695c9bec26a000fc88ef54895
+
+https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/include/asm/book3s/64/mmu.h?commit=7111951b8d4973bda27ff663f2cf18b663d15b48#n38
 
 # Page Table Geometry
+
+This defines the size of the user virtual address space.
 
 ## 64-bit
 ### Book3S
@@ -39,3 +48,8 @@ See [this email from Aneesh](https://lore.kernel.org/linuxppc-dev/87y318wp9r.fsf
 ===
 
 Some details from Christophe: https://lore.kernel.org/linuxppc-dev/badfcf58-9fcb-6189-c9db-e8429f88799e@c-s.fr/
+
+Hash MMU voodoo
+===============
+
+See [this email from Aneesh](https://lore.kernel.org/linuxppc-dev/87y318wp9r.fsf@linux.ibm.com), which refers to [this commit](https://git.kernel.org/torvalds/c/56eecdb912b536a4fa97fb5bfe5a940a54d79be6).
