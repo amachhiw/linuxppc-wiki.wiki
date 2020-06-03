@@ -32,3 +32,5 @@ Risk level | Description
 2          | Performance (no security)
 4          | Native DD2.3
 5          | ????
+
+There is some documentation on changing the risk level (aka. init level) on [the Raptor wiki](https://wiki.raptorcs.com/wiki/Configuring_Spectre_Protection_Level).
