@@ -49,6 +49,9 @@ This defines the size of the user virtual address space.
 
 Some details from Christophe: https://lore.kernel.org/linuxppc-dev/badfcf58-9fcb-6189-c9db-e8429f88799e@c-s.fr/
 
+Christophe on 8xx page table layout:
+https://lore.kernel.org/linuxppc-dev/16ad8cab-08e2-27a7-6803-baadc6b8721b@csgroup.eu
+
 Hash MMU voodoo
 ===============
 
