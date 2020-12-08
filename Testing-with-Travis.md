@@ -1,3 +1,5 @@
+# Deprecated - Travis is no longer providing free builds for OSS
+
 You can get Travis CI to do test builds of your branch by doing the following:
  - fork the [linuxppc](https://github.com/linuxppc/linux) repo on github.
  - configure [Travis](https://travis-ci.org) to build that repo
