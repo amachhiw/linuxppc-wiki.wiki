@@ -2,6 +2,7 @@ Linux for powerpc specific CVEs we're aware of.
 
 | CVE | Title | Since | Fixed in |
 |-----|-------|-------|----------|
+| [CVE-2020-4788](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-4788)       | Local user could obtain sensitive information from the data in the L1 cache under extenuating circumstances | - | v5.10 |
 | [CVE-2019-15031](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-15031)     | Data leak with FP/VMX  triggerable by interrupt in transaction | v4.15 | v5.3 |
 | [CVE-2019-15030](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-15030)     | Data leak with FP/VMX  triggerable by unavailable exception in transaction | v4.12 | v5.3 |
 | [CVE-2019-13648](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-13648)     | Kernel crash in TM handling triggerable by any local user | v3.9 | v5.3 |
