@@ -6,6 +6,7 @@
  Spectre v2    | Power9N DD2.3   | Count cache flush                       | Yes             |
  Meltdown      | Power8 / Power9 | RFI Flush                               | Yes             |
  Spectre v4    | Power8 / Power9 | Store-to-load flush barrier<sup>3</sup> | Yes             |
+ CVE-2020-4788 | Power9          | Flush after user access                 | Yes             |
 
 **1**: Only mitigates code that has been patched to use the barrier.
 
@@ -105,13 +106,14 @@ Some mitigations can be controlled by the kernel at boottime/runtime.
 They can be disabled by booting with `mitigations=off` on the kernel command line.
 
 Or individual mitigations can be controlled using `no_rfi_flush`/`nopti`,
-`nospectre_v1`, `nospectre_v2`, `no_stf_barrier`, `nospec_store_bypass_disable`.
+`nospectre_v1`, `nospectre_v2`, `no_stf_barrier`, `nospec_store_bypass_disable`,
+`no_uaccess_flush`.
 
 Some can be controlled at runtime via debugfs, as a group:
 
 ```
 # cd /sys/kernel/debug/powerpc
-# echo 0 | tee rfi_flush stf_barrier count_cache_flush barrier_nospec
+# echo 0 | tee rfi_flush stf_barrier count_cache_flush barrier_nospec uaccess_flush
 ```
 
 Or individually:
