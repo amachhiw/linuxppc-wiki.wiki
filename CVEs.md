@@ -3,7 +3,7 @@ Linux for powerpc specific CVEs we're aware of.
 | CVE | Title | Since | Fixed in |
 |-----|-------|-------|----------|
 | [CVE-2021-37576](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-37576)     | Guest to host memory corruption in H_RTAS due to missing nargs check | v3.10 | v5.14 |
-| [CVE-2020-4788](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-4788)       | Speculation on incompletely validated data on IBM Power9 | - | v5.10 |
+| [CVE-2020-4788](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-4788) [(details)](https://github.com/linuxppc/wiki/wiki/CVE-2020-4788) | Speculation on incompletely validated data on IBM Power9 | - | v5.10 |
 | [CVE-2019-18660](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-18660) [(details)](https://github.com/linuxppc/wiki/wiki/CVE-2019-18660) | Spectre RSB mitigation missing on <= P9 DD 2.2 | - | v5.5 |
 | [CVE-2019-15031](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-15031)     | Data leak with FP/VMX  triggerable by interrupt in transaction | v4.15 | v5.3 |
 | [CVE-2019-15030](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-15030)     | Data leak with FP/VMX  triggerable by unavailable exception in transaction | v4.12 | v5.3 |
