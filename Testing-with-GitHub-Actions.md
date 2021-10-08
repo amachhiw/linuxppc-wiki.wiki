@@ -1,6 +1,6 @@
 You can get GitHub to do test builds of your branch by doing the following:
 
-- fork the **linuxppc/linux-ci** [repo](https://github.ibm.com/linuxppc/linux-ci) on github. **Note** not the main `linux` repository.
+- fork the **linuxppc/linux-ci** [repo](https://github.com/linuxppc/linux-ci) on github. **Note** not the main `linux` repository.
 - enable GitHub actions for your forked repository
 - create a branch based on the `merge` branch
 - add your work on top
