@@ -29,8 +29,9 @@ Community Support
 | Debian unstable | ppc64le | :heavy_check_mark: | [v5.14.y](https://packages.debian.org/sid/linux-image-powerpc64le)    |                 | |
 | Fedora 33       | ppc64le | :heavy_check_mark: | [v5.14.y](https://src.fedoraproject.org/rpms/kernel/commits/f33)      |                 | |
 | Fedora 34       | ppc64le | :heavy_check_mark: | [v5.14.y](https://src.fedoraproject.org/rpms/kernel/commits/f34)      |                 | |
-| Void PPC        | ppc64   | :heavy_check_mark: | Rolling |
-| Void PPC        | ppc64le | :heavy_check_mark: | Rolling |
+| Void PPC        | ppc32s  | :no_entry_sign:    | Rolling ([currently v5.10](https://github.com/void-ppc/void-packages/blob/master/srcpkgs/linux5.10)) | | [Kernel config](https://github.com/void-ppc/void-packages/blob/master/srcpkgs/linux5.10/files/ppc-dotconfig) |
+| Void PPC        | ppc64   | :heavy_check_mark: | Rolling ([currently v5.10](https://github.com/void-ppc/void-packages/blob/master/srcpkgs/linux5.10)) | | [Kernel config](https://github.com/void-ppc/void-packages/blob/master/srcpkgs/linux5.10/files/ppc64-dotconfig) |
+| Void PPC        | ppc64le | :heavy_check_mark: | Rolling ([currently v5.10](https://github.com/void-ppc/void-packages/blob/master/srcpkgs/linux5.10)) | | [Kernel config](https://github.com/void-ppc/void-packages/blob/master/srcpkgs/linux5.10/files/ppc64le-dotconfig) |
 
 Unofficial / Unsupported / EOL
 ---
