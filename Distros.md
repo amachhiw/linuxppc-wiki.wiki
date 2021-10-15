@@ -8,6 +8,7 @@ Distros with powerpc support
 | Ubuntu 18.04    | ppc64le | :heavy_check_mark: | [v4.15.0](https://kernel.ubuntu.com/git/ubuntu/ubuntu-bionic.git/)    | April 2023/2028 | [More info](https://wiki.ubuntu.com/Releases) |
 | Ubuntu 20.04    | ppc64le | :heavy_check_mark: | [v5.4](https://kernel.ubuntu.com/git/ubuntu/ubuntu-focal.git/)        | April 2025/2030 | [More info](https://wiki.ubuntu.com/Releases) |
 | Ubuntu 21.04    | ppc64le | :heavy_check_mark: | [v5.11](https://kernel.ubuntu.com/git/ubuntu/ubuntu-hirsute.git/)     | Jan 2022        | [More info](https://wiki.ubuntu.com/Releases) |
+| Ubuntu 21.10    | ppc64le | :heavy_check_mark: | [v5.13](https://kernel.ubuntu.com/git/ubuntu/ubuntu-impish.git/)      | July 2022       | [More info](https://wiki.ubuntu.com/Releases) |
 | RHEL 8          | ppc64le | :heavy_check_mark: | v4.18.0                                                               |                 | [More info](https://access.redhat.com/articles/3078#RHEL8) |
 | RHEL 7          | ppc64le | :heavy_check_mark: | v3.10.0                                                               |                 | [More info](https://access.redhat.com/articles/3078#RHEL7) |
 | SLES 11 SP4     | ppc64le | :no_entry_sign:    | [v3.0.101](https://kernel.opensuse.org/cgit/kernel/log/?h=SLE11-SP4)  |                 | [More info](https://www.suse.com/support/kb/doc/?id=000019587) |
