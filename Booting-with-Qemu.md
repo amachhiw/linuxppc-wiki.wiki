@@ -43,7 +43,7 @@ Shutdown with `halt`.
 
 Newer Qemu versions can also run a powernv machine (simulation of bare metal):
 
-https://github.com/legoater/qemu/wiki/PowerNV
+https://qemu.readthedocs.io/en/latest/system/ppc/powernv.html
 
 ## KVM issues
 
