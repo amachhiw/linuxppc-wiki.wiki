@@ -2,6 +2,7 @@ Linux for powerpc specific CVEs we're aware of.
 
 | CVE | Title | Since | Fixed in |
 |-----|-------|-------|----------|
+| [CVE-2021-43056](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-43056) | KVM guest can trigger host crash on Power8                           | v5.2  | v5.15    |
 | [CVE-2021-37576](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-37576) [(details)](https://github.com/linuxppc/wiki/wiki/CVE-2021-37576) | Guest to host memory corruption in H_RTAS due to missing nargs check | v3.10 | v5.14 |
 | [CVE-2020-4788](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-4788) [(details)](https://github.com/linuxppc/wiki/wiki/CVE-2020-4788) | Speculation on incompletely validated data on IBM Power9 | - | v5.10 |
 | [CVE-2019-18660](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-18660) [(details)](https://github.com/linuxppc/wiki/wiki/CVE-2019-18660) | Spectre RSB mitigation missing on <= P9 DD 2.2 | - | v5.5 |
