@@ -1,3 +1,12 @@
+BML
+---
+
+Bare Metal Linux.
+
+Originally and still the name for the internal project to run Linux on bare metal, ie. without using a hypervisor of any kind.
+
+Also used to refer to Linux running on bare metal in the general sense, ie. on OpenPower machines.
+
 KVM
 ---
 
