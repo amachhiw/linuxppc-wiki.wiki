@@ -7,6 +7,13 @@ Originally and still the name for the internal project to run Linux on bare meta
 
 Also used to refer to Linux running on bare metal in the general sense, ie. on OpenPower machines.
 
+DD
+--
+
+A processor level.
+
+The first version of a processor is DD1, the second is DD2 etc. Sometimes there are point releases with minor changes, eg. DD2.1 DD2.2 etc.
+
 GA
 --
 
