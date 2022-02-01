@@ -14,6 +14,13 @@ A processor level.
 
 The first version of a processor is DD1, the second is DD2 etc. Sometimes there are point releases with minor changes, eg. DD2.1 DD2.2 etc.
 
+FSP
+---
+
+Flexible Service Processor.
+
+Similar to a BMC, small processor that powers on and manages the system. Used in all older Power systems and some newer ones.
+
 GA
 --
 
@@ -48,6 +55,15 @@ Logical Partitions.
 https://en.wikipedia.org/wiki/Logical_partition
 
 Similar to guests or virtual machines, often used interchangably.
+
+OpenBMC
+-------
+
+An open source Linux distribution for BMCs.
+
+https://en.wikipedia.org/wiki/OpenBMC
+
+Used on some OpenPower and Power machines.
 
 phyp
 ----
