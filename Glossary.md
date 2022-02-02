@@ -70,7 +70,7 @@ Used on some OpenPower and Power machines.
 
 The hypervisor component of PowerVM. It runs bare metal and configures the machine to run guests, aka. LPARs.
 
-## Platform Firmware
+## Partition Firmware (PFW)
 
 Common name for the firmware component of PowerVM, provides SMS and Open Firmware to guests running under phyp.
 
