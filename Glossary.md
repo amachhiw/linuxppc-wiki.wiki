@@ -12,6 +12,16 @@ A processor level.
 
 The first version of a processor is DD1, the second is DD2 etc. Sometimes there are point releases with minor changes, eg. DD2.1 DD2.2 etc.
 
+## Device Tree
+
+The device tree concept originates from Open Firmware. In that context it as a data structure owned by Open Firmware which describes the hardware in the system as a tree structure.
+
+When running as a client of Open Firmware, Linux can inspect the device tree via Open Firmware calls. However during boot Linux takes over from Open Firmware, so to retain access to the information in the device tree Linux "flattens" the contents of the device tree into an in-memory data structure that Linux owns. This is referred to as a "flattened device tree" or "FDT".
+
+The flattened device tree was adopted by parts of the ARM ecosystem to pass information from firmware to Linux, which lead to the creation of the [devicetree.org](https://www.devicetree.org/) specification.
+
+Linux running as a pseries guest uses Open Firmware and flattens the device tree itself during boot. On powernv systems a flattened device tree is passed to Linux by skiboot.
+
 ## iSeries
 
 Used to refer to platform code in Linux that allowed Linux to run on [PowerPC-AS](https://en.wikipedia.org/wiki/IBM_RS64) processors under [OS/400](https://en.wikipedia.org/wiki/IBM_i). Originally it was a marketing name at some point in time for those systems.
@@ -65,6 +75,14 @@ An open source Linux distribution for BMCs.
 https://en.wikipedia.org/wiki/OpenBMC
 
 Used on some OpenPower and Power machines.
+
+## Open Firmware
+
+The [standard](https://en.wikipedia.org/wiki/Open_Firmware) that defines the firmware interface used for pseries LPARs/guests at boot. Also used on some older 64-bit bare metal machines, and some 32-bit machines.
+
+Specified in [IEEE 1275](https://www.openfirmware.info/data/docs/of1275.pdf).
+
+Open Firmware is where the "device tree" concept originates.
 
 ## phyp
 
@@ -154,8 +172,19 @@ From [wikipedia](https://en.wikipedia.org/wiki/OpenPOWER_Foundation):
 
 `OpenPOWER` is also sometimes used to refer to `Power ISA` machines that are either not manufactured by IBM, or IBM machines that do not run `PowerVM`, however that is mostly a marketing distinction, rather than a technical one.
 
+## skiboot
+
+Part of the firmware used on OpenPOWER systems. Also used as part of BML since Power9.
+
+skiboot implements the OPAL API, and is the only functional implementation of the OPAL API, so "skiboot" and "OPAL" are sometimes used interchangably.
+
+https://github.com/open-power/skiboot
+
 ## SLOF
 
 Slimline Open Firmware, or Segher's Lame Open Firmware.
+
+An open source Open Firmware implementation. Used by qemu for pseries guests, as well as
+on some old bare metal machines.
 
 https://github.com/aik/SLOF
