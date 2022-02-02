@@ -10,7 +10,7 @@ There is a list of issues labeled "easy" [here](https://github.com/linuxppc/issu
 
 We track the status of patches using patchwork at the [ozlabs.org patchwork](http://patchwork.ozlabs.org/project/linuxppc-dev/list/).
 
-
+We have a [[Glossary]] of confusing terminology that may be helpful.
 
 * [[How to build the kernel for powerpc|Building-powerpc-kernels]]
 * [[How to boot a powerpc kernel using QEMU|Booting-with-Qemu]]
