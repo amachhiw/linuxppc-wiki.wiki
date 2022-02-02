@@ -14,6 +14,30 @@ A processor level.
 
 The first version of a processor is DD1, the second is DD2 etc. Sometimes there are point releases with minor changes, eg. DD2.1 DD2.2 etc.
 
+iSeries
+-------
+
+Used to refer to platform code in Linux that allowed Linux to run on [PowerPC-AS](https://en.wikipedia.org/wiki/IBM_RS64) processors under [OS/400](https://en.wikipedia.org/wiki/IBM_i). Originally it was a marketing name at some point in time for those systems.
+
+iSeries was an evolution of the AS/400, which in turn evolved out of System/38. Since the mid 2000's they are officially referred to as "System i" which is often abreviated just to "i", as compared to "Z" (s390) and "P" (Power).
+
+Later the iSeries and pSeries systems converged and Linux [dropped support](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8ee3e0d69623cd74f626cbd2b9f237ad45519e3f) for running under OS/400.
+
+https://en.wikipedia.org/wiki/IBM_AS/400
+
+https://web.archive.org/web/20210723021907/http://mrfunk.info/?page_id=5
+
+pSeries
+-------
+
+Refers to [platform code](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/platforms/pseries) in Linux that allows Linux to run para-virtualised on Power processors.
+
+Originally it was a marketing name for Power processors based systems, later changed to "System p" and then ["Power Systems"](https://en.wikipedia.org/wiki/IBM_Power_Systems).
+
+It's also used in Qemu to refer to the machine type that emulates a para-virtualised Power system.
+
+Contrast with the `powernv` platform which allows Linux to run on bare metal Power systems.
+
 FSP
 ---
 
