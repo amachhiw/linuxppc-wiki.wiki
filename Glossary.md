@@ -52,13 +52,13 @@ Some of the code is generic, ie. works across architectures, but there is also a
 
 https://www.kernel.org/doc/html/latest/virt/kvm/api.html
 
-## KVM PR
-
-The mode of KVM where Linux runs in supervisor mode (not hypervisor mode), and guests run in PR mode, ie. userspace, and trap into the kernel for any privileged behaviour. Can run on top of PowerVM.
-
 ## KVM HV
 
 The mode of KVM where Linux runs as the true hypervisor, ie. in hypervisor mode, and guests run in supervisor mode. This is only possible when Linux is running bare metal.
+
+## KVM PR
+
+The mode of KVM where Linux runs in supervisor mode (not hypervisor mode), and guests run in PR mode, ie. userspace, and trap into the kernel for any privileged behaviour. Can run on top of PowerVM.
 
 ## LPAR
 
@@ -84,35 +84,13 @@ Specified in [IEEE 1275](https://www.openfirmware.info/data/docs/of1275.pdf).
 
 Open Firmware is where the "device tree" concept originates.
 
-## phyp
-
-The hypervisor component of PowerVM. It runs bare metal and configures the machine to run guests, aka. LPARs.
-
 ## Partition Firmware (PFW)
 
 Common name for the firmware component of PowerVM, provides SMS and Open Firmware to guests running under phyp.
 
-## powerpc
+## phyp
 
-We use `powerpc` to refer to the name of the kernel architecture, ie. `arch/powerpc`. This encompasses the 32-bit and 64-bit code bases that used to live in `arch/ppc` and `arch/ppc64`.
-
-## ppc
-
-Written in lowercase, `ppc` refers to the 32-bit kernel architecture, `arch/ppc`, that was merged into `arch/powerpc`.
-
-It was and remains the value returned by `uname -m` for 32-bit machines.
-
-Note that it's pronounced pee-pee-cee. We also use `ppc` in various places in the code as a shortened version of `powerpc`, because it's good for keeping identifiers shorter.
-
-## ppc64
-
-Again in lowercase, `ppc64` refers to the 64-bit kernel architecture `arch/ppc64` that was merged into `arch/powerpc`.
-
-It was and remains the value returned by `uname -m` for 64-bit **big endian** machines.
-
-## ppc64le
-
-`ppc64le` is the value returned by `uname -m` for 64-bit **little endian** machines. The code that supports that exists in `arch/powerpc` and is largely the same as the `ppc64` code, with some changes to support little endian.
+The hypervisor component of PowerVM. It runs bare metal and configures the machine to run guests, aka. LPARs.
 
 ## powernv
 
@@ -121,14 +99,6 @@ The name `powernv` refers to a specific platform within the kernel tree, `arch/p
 The name `powernv` stands for `power non-virtualised` and is meant to differentiate it from the `pseries` platform, which is always para-virtualised and assumes the presence of a hypervisor. In contrast the `powernv` platform can run "bare metal", ie. without a hypervisor. In fact when KVM is enabled a `powernv` machine can be a hypervisor for guests running Linux or other operating systems.
 
 The `powernv` platform does more or less assume the presence of `skiboot` aka `OPAL/opal`, which is the open source low level firmware written by IBM. However both Linux and skiboot run with the same privilege, so Linux is in full control of the machine.
-
-## PowerVM
-
-Easily confused with `powernv` is `PowerVM`. This is the name for IBM's [proprietary hypervisor](https://en.wikipedia.org/wiki/PowerVM), which runs on some Power systems sold by IBM.
-
-The actual hypervisor component is commonly referred to as "phyp".
-
-When Linux runs on `PowerVM` it uses the `pseries` platform code, which uses the `PAPR` para-virtualised kernel/hypervisor API.
 
 ## Power
 
@@ -153,6 +123,36 @@ The name [`PowerPC`](https://en.wikipedia.org/wiki/PowerPC) refers to the ISA cr
 From [wikipedia](https://en.wikipedia.org/wiki/Power.org):
 
 > Power.org was an organization whose purpose was to develop, enable and promote Power Architecture technology. Its objective was to establish open standards, guidelines, best practices and certifications for Power Architecture, and to drive adoption of the platform.
+
+## PowerVM
+
+Easily confused with `powernv` is `PowerVM`. This is the name for IBM's [proprietary hypervisor](https://en.wikipedia.org/wiki/PowerVM), which runs on some Power systems sold by IBM.
+
+The actual hypervisor component is commonly referred to as "phyp".
+
+When Linux runs on `PowerVM` it uses the `pseries` platform code, which uses the `PAPR` para-virtualised kernel/hypervisor API.
+
+## powerpc
+
+We use `powerpc` to refer to the name of the kernel architecture, ie. `arch/powerpc`. This encompasses the 32-bit and 64-bit code bases that used to live in `arch/ppc` and `arch/ppc64`.
+
+## ppc
+
+Written in lowercase, `ppc` refers to the 32-bit kernel architecture, `arch/ppc`, that was merged into `arch/powerpc`.
+
+It was and remains the value returned by `uname -m` for 32-bit machines.
+
+Note that it's pronounced pee-pee-cee. We also use `ppc` in various places in the code as a shortened version of `powerpc`, because it's good for keeping identifiers shorter.
+
+## ppc64
+
+Again in lowercase, `ppc64` refers to the 64-bit kernel architecture `arch/ppc64` that was merged into `arch/powerpc`.
+
+It was and remains the value returned by `uname -m` for 64-bit **big endian** machines.
+
+## ppc64le
+
+`ppc64le` is the value returned by `uname -m` for 64-bit **little endian** machines. The code that supports that exists in `arch/powerpc` and is largely the same as the `ppc64` code, with some changes to support little endian.
 
 ## pSeries
 
