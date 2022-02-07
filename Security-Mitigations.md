@@ -129,7 +129,7 @@ And/or they can be (re)enabled by echoing `1` instead of `0`.
 The mitigations that can't be controlled by the kernel may be controllable via
 firmare settings at IPL time.
 
-On FSP systems these are available via the ASMI menus, under `System Configuration -> Speculative Execution Control`.
+On FSP systems these are available via the ASMI menus, under `System Configuration -> Speculative Execution Control`. Note that when the system is set to `Speculative execution fully enabled` firmware tells the kernel that the vulnerabilities are not present, so reporting such as the `sysfs` files and `lscpu` will show `Not affected`, which is misleading.
 
 On BMC systems they may be controllable via the BMC, [details here](https://wiki.raptorcs.com/wiki/Configuring_Spectre_Protection_Level).
 
