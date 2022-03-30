@@ -6,15 +6,7 @@
 
 ## Getting a rootdisk
 
-For little endian:
-
-    wget https://openpower.xyz/job/initramfs/job/buildroot-master/lastSuccessfulBuild/artifact/rootfs-le.cpio.xz
-
-For big endian:
-
-    wget https://openpower.xyz/job/initramfs/job/buildroot-master/lastSuccessfulBuild/artifact/rootfs-be.cpio.xz
-
-There are also root disks built by Guenter Roeck available here:
+There are root disks built by Guenter Roeck available here:
 
 https://github.com/groeck/linux-build-test/tree/master/rootfs
 
