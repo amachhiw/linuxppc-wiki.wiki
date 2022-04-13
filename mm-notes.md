@@ -1,11 +1,29 @@
-# Real memory limits
+# Real Memory Limits
 
 ## 64-bit
 ### Book3S
 
-https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4ffe713b7587b14695c9bec26a000fc88ef54895
+Since v4.20:
 
-https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/include/asm/book3s/64/mmu.h?commit=7111951b8d4973bda27ff663f2cf18b663d15b48#n38
+System RAM is limited to 512TB due to limitations of the percpu allocator.
+
+However the linear mapping can extend up to 2PB, to support nvdimm.
+
+See commit [`4ffe713b7587 ("powerpc/mm: Increase the max addressable memory to 2PB")`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4ffe713b7587b14695c9bec26a000fc88ef54895)
+for more detail.
+
+MMU	  | Page size | RAM Limit | Limit | Notes
+------|-----------|-----------|-------|------
+Radix | 64K       | 512TB     |  2PB  | [`#define R_MAX_PHYSMEM_BITS	51`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/include/asm/book3s/64/radix.h?commit=f443e374ae131c168a065ea1748feac6b2e76613#n105)
+Radix | 4K        | 512TB     |  2PB  | [`#define R_MAX_PHYSMEM_BITS	51`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/include/asm/book3s/64/radix.h?commit=f443e374ae131c168a065ea1748feac6b2e76613#n105)
+Hash  | 64K       | 512TB     |  2PB  | [`#define H_MAX_PHYSMEM_BITS	51`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/powerpc/include/asm/book3s/64/hash-64k.h?commit=f443e374ae131c168a065ea1748feac6b2e76613#n19)
+Hash  | 4K        | 61TB      |  61TB | See [`7746406baa3b ("powerpc/book3s64/hash/4k: Support large linear mapping range with 4K")`](https://git.kernel.org/torvalds/c/7746406baa3bc9e23fdd7b7da2f04d86e25ab837)
+
+Note that on some systems memory on the second NUMA node will appear at a high address.
+
+For example on Power9 memory on the second node begins at 32TB. So a system with 4GB on each node would have memory at 0-4GB and 32768GB-32772GB.
+
+Because RAM is mapped 1:1 in the linear mapping that gap will be reflected in the linear mapping, meaning kernel code will see addresses 32TB above `PAGE_OFFSET`.
 
 # Page Table Geometry
 
