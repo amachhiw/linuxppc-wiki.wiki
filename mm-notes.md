@@ -25,6 +25,70 @@ For example on Power9 memory on the second node begins at 32TB. So a system with
 
 Because RAM is mapped 1:1 in the linear mapping that gap will be reflected in the linear mapping, meaning kernel code will see addresses 32TB above `PAGE_OFFSET`.
 
+# Address Ranges
+
+## 64-bit
+### Book3S
+#### Radix and Hash 64K
+
+Start Address        | End Address          | Size  | Use                    | Notes
+---------------------|----------------------|-------|------------------------|-------
+`0x0000000000000000` | `0x00007fffffffffff` | 128TB | Default mmap space     | `DEFAULT_MAP_WINDOW_USER64`
+`0x0000000000000000` | `0x000fffffffffffff` | 4PB   | Userspace              | `TASK_SIZE_4PB`
+`0x5deadbeef0000000` |                      | ±~5XB | Illegal pointer value  | `CONFIG_ILLEGAL_POINTER_VALUE`
+`0xc000000000000000` | `0xc001ffffffffffff` | 512TB | linear mapping of RAM  | 1:1, `PAGE_OFFSET`
+`0xc002000000000000` | `0xc007ffffffffffff` | 1.5PB | linear mapping non-RAM | 1:1
+`0xc008000000000000` | `0xc009ffffffffffff` | 512TB | vmalloc, modules       | Dynamic, `H_KERN_VIRT_START`, `RADIX_KERN_VIRT_START`, `RADIX_VMALLOC_START`
+`0xc00a000000000000` | `0xc00bffffffffffff` | 512TB | ioremap                | Dynamic, `RADIX_KERN_IO_START`, `H_KERN_IO_START`
+`0xc00c000000000000` | `0xc00dffffffffffff` | 512TB | vmemmap                | Dynamic, `RADIX_VMEMMAP_START`, `H_VMEMMAP_START`
+`0xc00e000000000000` | `0xffffffffffffffff` |       | not used               | out of page table range
+
+See:
+ - [`0034d395f89d ("powerpc/mm/hash64: Map all the kernel regions in the same 0xc range")`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0034d395f89d9c092bb15adbabdca5283e258b41).
+ - `arch/powerpc/include/asm/book3s/64/radix.h`
+ - `arch/powerpc/include/asm/book3s/64/hash-64k.h`
+
+#### Radix 4K
+
+Start Address        | End Address          | Size  | Use                    | Notes
+---------------------|----------------------|-------|------------------------|-------
+`0x0000000000000000` | `0x00003fffffffffff` | 64TB  | Userspace              | `TASK_SIZE_64TB`
+ ... as for 64K      |
+
+#### Hash 4K
+
+Start Address        | End Address          | Size  | Use                    | Notes
+---------------------|----------------------|-------|------------------------|-------
+`0x0000000000000000` | `0x00003fffffffffff` | 64TB  | Userspace              | `TASK_SIZE_64TB`
+`0x5deadbeef0000000` |                      | ±~5XB | Illegal pointer value  | `CONFIG_ILLEGAL_POINTER_VALUE`
+`0xc000000000000000` | `0xc0003cffffffffff` | 61TB  | linear mapping of RAM  | 1:1, `PAGE_OFFSET`
+`0xc0003d0000000000` | `0xc0003dffffffffff` | 1TB   | vmalloc, modules       | Dynamic, `H_KERN_VIRT_START`
+`0xc0003e0000000000` | `0xc0003effffffffff` | 1TB   | ioremap                | Dynamic, `H_KERN_IO_START`
+`0xc0003f0000000000` | `0xc0003fffffffffff` | 1TB   | vmemmap                | Dynamic, `H_VMEMMAP_START`
+`0xc000400000000000` | `0xffffffffffffffff` |       | not used               |
+
+See:
+ - [`7746406baa3b ("powerpc/book3s64/hash/4k: Support large linear mapping range with 4K")`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=7746406baa3bc9e23fdd7b7da2f04d86e25ab837).
+ - `arch/powerpc/include/asm/book3s/64/hash-4k.h`
+
+### Book3E
+
+Start Address        | End Address          | Size     | Use                    | Notes
+---------------------|----------------------|----------|------------------------|-------
+`0x0000000000000000` | `0x00003fffffffffff` | 64TB     | Userspace              | `TASK_SIZE_64TB`
+`0x5deadbeef0000000` |                      | ~ -5XB, +2XB | Illegal pointer value  | `CONFIG_ILLEGAL_POINTER_VALUE`
+`0x8000000000000000` | `0x800003ffffffffff` | 4TB      | vmalloc, modules       | `KERN_VIRT_START`
+`0x8000040000000000` | `0x800007ffffffffff` | 4TB      | vmemmap                |
+`0x8000080000000000` | `0x80000bfffdffffff` | 4TB-32MB | ioremap                |
+`0x80000bfffe000000` | `0x80000bffffffffff` | 32MB     | fixmap                 |
+`0x80000c0000000000` | `0xbfffffffffffffff` | ~3XB     | not used               |
+`0xc000000000000000` | `0xc0000fffffffffff` | 16TB     | linear mapping of RAM  | 1:1, `PAGE_OFFSET`
+`0xc000100000000000` | `0xffffffffffffffff` |          | not used               |
+
+See:
+ - `arch/powerpc/include/asm/nohash/64/pgtable.h`
+ - `arch/powerpc/include/asm/nohash/mmu-book3e.h`
+
 # Page Table Geometry
 
 This defines the size of the user virtual address space.
