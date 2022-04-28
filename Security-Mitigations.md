@@ -169,3 +169,32 @@ Risk level | Description
 
 There is some documentation on changing the risk level (aka. init level) on [the Raptor wiki](https://wiki.raptorcs.com/wiki/Configuring_Spectre_Protection_Level).
 
+# Power 10 firmware feature flags
+
+Extracted from [the hostboot source](https://raw.githubusercontent.com/open-power/hostboot/master-p10/src/usr/hdat/hdatiplparms.H)
+
+Feature                                   | DD 1.0 |
+------------------------------------------|--------|
+fw-bcctrl-serialized                      | -      |
+fw-branch-hints-honored                   | -      |
+fw-count-cache-disabled                   | -      |
+fw-count-cache-flush-bcctr2,0,0           | on     |
+fw-l1d-thread-split                       | -      |
+fw-link-stack-disabled                    | -      |
+fw-link-stack-flush-bcctr2,0,0            | -      |
+inst-l1d-flush-ori30,30,0                 | -      |
+inst-l1d-flush-trig2                      | -      |
+inst-spec-barrier-ori31,31,0              | on     |
+inst-thread-reconfig-control-trig0-1      | -      |
+needs-count-cache-flush-on-context-switch | on     |
+needs-l1d-flush-msr-hv-1-to-0             | -      |
+needs-l1d-flush-msr-pr-0-to-1             | -      |
+needs-link-stack-flush-on-context-switch  | on     |
+needs-spec-barrier-for-bound-checks       | on     |
+no-need-l1d-flush-kernel-on-user-access   | on     |
+no-need-l1d-flush-msr-pr-1-to-0           | on     |
+no-need-store-drain-on-priv-state-switch  | on     |
+speculation-policy-favor-security         | on     |
+user-mode-branch-speculation              | -      |
+
+
