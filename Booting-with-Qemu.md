@@ -31,9 +31,19 @@ machine		: CHRP IBM pSeries (emulated by qemu)
 
 Shutdown with `halt`.
 
+## Faster boot
+
+Qemu 7.0 was released with a replacement for SLOF called VOF that is much quicker. SOLF is still the default, so it must be enabled on the command line:
+
+```
+qemu-system-ppc64 -M pseries,x-vof=on -nographic -serial mon:stdio -nodefaults -kernel vmlinux
+```
+
+It can be used with both KVM and TCG.
+
 ## PowerNV
 
-Newer Qemu versions can also run a powernv machine (simulation of bare metal):
+Qemu can also run a powernv machine (simulation of bare metal):
 
 https://qemu.readthedocs.io/en/latest/system/ppc/powernv.html
 
