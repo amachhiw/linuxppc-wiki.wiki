@@ -95,6 +95,9 @@ This defines the size of the user virtual address space.
 
 ## 64-bit
 ### Book3S
+
+See also [MM History](https://github.com/linuxppc/wiki/wiki/MM-History).
+
 #### Hash
 ##### 64K
 ```
