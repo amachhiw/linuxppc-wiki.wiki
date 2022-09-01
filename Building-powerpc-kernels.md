@@ -33,12 +33,15 @@ Then set `CROSS_COMPILE`:
 
 Install the cross-toolchain with:
 
-    sudo dnf install gcc-c++-powerpc64-linux-gnu binutils-powerpc64-linux-gnu 
-    dnf install gcc-powerpc64-linux-gnu
+    sudo dnf install gcc-powerpc64le-linux-gnu binutils-powerpc64le-linux-gnu
 
-Then for both endians:
+If you don't already have them installed, you also need:
 
-    export CROSS_COMPILE=powerpc64-linux-gnu-
+    sudo dnf install make gcc diffutils bc flex bison perl libmpc-devel openssl openssl-devel xz cpio
+
+Then set `CROSS_COMPILE`:
+
+    export CROSS_COMPILE=powerpc64le-linux-gnu-
 
 ## Building
 
@@ -51,22 +54,26 @@ To set the architecture use:
 
     export ARCH=powerpc
 
-We also need to set the cross compiler. Depending on which one you're using, and
-which endian you're building for it differs slightly. If you followed the
-instructions above to install a toolchain, you've already done it by setting `CROSS_COMPILE`. If you
-didn't follow the instructions above then you'll have to set `CROSS_COMPILE` to
-the path of your cross compiler.
+We also need to set the cross compiler. If you followed the instructions above to install
+a toolchain, you've already done it by setting `CROSS_COMPILE`. If you didn't follow the
+instructions above then you'll have to set `CROSS_COMPILE` to the path of your cross
+compiler.
 
-Then you can build the kernel for little endian with:
+Then you can build the kernel for ppc64le with:
 
-    make powernv_defconfig        # or pseries_le_defconfig, or ppc64le_defconfig
-    make
-
-Or for big endian with:
-
-    make ppc64_defconfig        # or pseries_defconfig, pmac32_defconfig etc.
+    make ppc64le_defconfig
     make
 
 For a faster build use:
 
     make -j $(nproc)
+
+You can build other configurations & platforms with other defconfigs:
+
+    make ppc64_defconfig            # PPC_BOOK3S_64
+    make corenet64_smp_defconfig    # PPC_BOOK3E_64
+    make pmac32_defconfig           # PPC_BOOK3S_32
+    make corenet32_smp_defconfig    # PPC_85xx
+    make mpc885_ads_defconfig       # PPC_8xx
+    make ppc40x_defconfig           # PPC_40x
+    make ppc44x_defconfig           # PPC_44x
