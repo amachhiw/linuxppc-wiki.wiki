@@ -10,12 +10,12 @@ Some distros ship a cross toolchain, otherwise you can use a tarball.
 
 You can use the toolchains helpfully provided by [bootlin](https://toolchains.bootlin.com/).
 
-    wget https://toolchains.bootlin.com/downloads/releases/toolchains/powerpc64-power8/tarballs/powerpc64-power8--glibc--stable-2021.11-1.tar.bz2
-    tar -xf powerpc64-power8--glibc--stable-2021.11-1.tar.bz2
+    wget https://toolchains.bootlin.com/downloads/releases/toolchains/powerpc64-power8/tarballs/powerpc64-power8--glibc--stable-2022.08-1.tar.bz2
+    tar -xf powerpc64-power8--glibc--stable-2022.08-1.tar.bz2
 
 Then set `CROSS_COMPILE`:
 
-    export CROSS_COMPILE=/tmp/powerpc64-power8--glibc--stable-2021.11-1/bin/powerpc64-linux-
+    export CROSS_COMPILE=/tmp/powerpc64-power8--glibc--stable-2022.08-1/bin/powerpc64-linux-
 
 ### Ubuntu
 
