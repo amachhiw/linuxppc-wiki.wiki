@@ -1,6 +1,8 @@
-In the beginning there was [the `arch/ppc` port](https://github.com/mpe/linux-fullhistory/commit/238327caacec57ec3c9e6a1db02370f3deec0c93)
+In the beginning there was [the `arch/ppc` port](https://github.com/mpe/linux-fullhistory/commit/238327caacec57ec3c9e6a1db02370f3deec0c93) for 32-bit machines.
 
-Later [the `arch/ppc64` port](https://github.com/mpe/linux-fullhistory/commit/c3aa9878533e724f639852c3d951e6a169e04081) was merged.
+In 2001 Peter Bergner [announced that v2.4 had booted on a 64-bit POWER3](https://lore.kernel.org/all/3A95AB71.FCECB41F@us.ibm.com/).
+
+In 2002 [the `arch/ppc64` port](https://github.com/mpe/linux-fullhistory/commit/c3aa9878533e724f639852c3d951e6a169e04081) was merged into v2.5.
 
 Other notable events:
 * [Initial pseries NUMA suport](https://github.com/mpe/linux-fullhistory/commit/68eb1b0e9bc286fe221a4813d96eae36e916b0a2)
