@@ -2,6 +2,7 @@ Linux for powerpc specific CVEs we're aware of.
 
 | CVE | Details | Title | Since | Fixed in |
 |-----|---------|-------|-------|----------|
+| [2022-32981](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-32981) | | Buffer overflow in ptrace PEEKUSER/POKEUSER on 32-bit | v3.13 | v5.19 |
 | [2021-43056](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-43056) | [Details](https://github.com/linuxppc/wiki/wiki/CVE-2021-43056) | KVM guest can trigger host crash on Power8                           | v5.2  | v5.15    |
 | [2021-37576](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-37576) | [Details](https://github.com/linuxppc/wiki/wiki/CVE-2021-37576) | Guest to host memory corruption in H_RTAS due to missing nargs check | v3.10 | v5.14 |
 | [2020-4788](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-4788)   | [Details](https://github.com/linuxppc/wiki/wiki/CVE-2020-4788) | Speculation on incompletely validated data on IBM Power9 | - | v5.10 |
