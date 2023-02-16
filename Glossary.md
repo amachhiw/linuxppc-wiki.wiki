@@ -6,6 +6,18 @@ Originally and still the name for the internal IBM project to run Linux on bare 
 
 Also used to refer to Linux running on bare metal in the general sense, ie. on OpenPower machines.
 
+## CHRP
+
+[Common Hardware Reference Platform](https://en.wikipedia.org/wiki/Common_Hardware_Reference_Platform).
+
+A mid-1990's specification developed by Apple, IBM, and Motorola after PReP. It specified the use of Open Firmware and RTAS.
+
+The spec allows 64-bit CPUs, but in Linux it is a 32-bit only platform. 64-bit machines with OF/RTAS are pseries.
+
+Example machine is the [IBM B50](https://t2sde.org/hardware/server/IBM/7046-B50/?hardware/server/IBM/7046-B50).
+
+https://web.archive.org/web/20110326120213/http://penguinppc.org/otherhw/
+ 
 ## DD
 
 A processor level.
@@ -153,6 +165,12 @@ It was and remains the value returned by `uname -m` for 64-bit **big endian** ma
 ## ppc64le
 
 `ppc64le` is the value returned by `uname -m` for 64-bit **little endian** machines. The code that supports that exists in `arch/powerpc` and is largely the same as the `ppc64` code, with some changes to support little endian.
+
+## PReP
+
+[PowerPC Reference Platform](https://en.wikipedia.org/wiki/PowerPC_Reference_Platform)
+
+An early 90's specification developed originally by IBM & Apple, though Apple pulled out at some point. Superseded by CHRP. Not a platform in Linux.
 
 ## pSeries
 
