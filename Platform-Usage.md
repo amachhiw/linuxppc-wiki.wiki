@@ -1,0 +1,136 @@
+The arch/powerpc code base supports many different platforms, and CPUs. This page tries to
+gather notes on which platforms are still in use, available, etc. and which are becoming
+obsolete.
+
+# 64-bit
+
+## Book3S
+
+### pseries / powernv
+
+Still developed & sold by IBM.
+
+IBM LPARs use the `pseries` platform, as does the QEMU `pseries` machine type.
+
+[Raptor Computing](https://www.raptorcs.com/) "Talos II" and "Blackbird" machines are `powernv`.
+
+Various other OpenPower branded machines also boot `powernv`.
+
+QEMU also has support for a `powernv` machine type.
+
+### powermac
+
+Bugs semi-regularly reported by Erhard F. on his G5 (2023).
+
+Testable in qemu with `qemu-system-ppc64 -M mac99`.
+
+### PS3
+
+Maintained by Geoff Levand.
+
+Still some active users, "more users now than a few years ago" [according to Geoff](https://lore.kernel.org/linuxppc-dev/a449698b-93f5-0742-77fe-5699544eab5c@infradead.org/) (2023).
+
+No qemu support.
+
+### Cell
+
+Shares the base Cell CPU enablement and `spufs` code with PS3.
+
+OzLabs still has one hooked up for automated boot testing, which helps ensure that PS3 doesn't regress.
+
+Latest hardware (QS22) released in 2008 and withdrawn from marketing in 2012.
+
+No qemu support.
+
+### pasemi
+
+Used in the [AmigaOne X1000](https://en.wikipedia.org/wiki/AmigaOne_X1000), which still has
+[active users](https://forum.hyperion-entertainment.com/viewforum.php?f=35&sid=d499a872768d6d7023fc2e8fa2edaf6e),
+and some users testing [upstream kernels](https://forum.hyperion-entertainment.com/viewtopic.php?f=35&t=4738&start=270).
+
+Bugs semi-regularly reported by Christian Zigotzky, eg.
+[December 2022](https://lore.kernel.org/all/747e3240-bb3f-3a0c-e998-02f3b4826704@xenosoft.de/).
+
+Orphan [since 2016](https://git.kernel.org/torvalds/c/56a5b8da29fb72816b8b6b0ae97985ac28d09c79).
+
+Less than 3K SLOC in total, and removing the platform wouldn't free up much other code.
+
+No qemu support.
+
+### Maple
+
+Used by the "Bimini" machine, aka. ["YDL Powerstation"](https://lwn.net/Articles/285538/),
+hardware was [similar to a Quad G5](https://web.archive.org/web/20081108004452/http://www.terrasoftsolutions.com/products/powerstation/breakdown.shtml),
+but different firmware.
+
+The Terra Soft product page has been 404 since ~2011.
+
+Even amongst PPC enthusiasists these machines were rare [see comments](https://www.talospace.com/2019/01/ibms-power9-retrospective-is-little-one.html).
+
+Less than 2K SLOC in total, and removing the platform wouldn't free up much other code.
+
+No qemu support.
+
+## Book3E
+
+In use by Christian Zigotzky on [A-EON AmigaOne X5000](https://lore.kernel.org/all/fc43f9eb-a60f-5c4a-a694-83029234a9c4@xenosoft.de) (2023).
+
+PowerPC Laptop folks are [still interested](https://marc.info/?l=qemu-ppc&m=167010779223370) (2023).
+<!-- Message-Id: RMC7QB$5B0997B51DD0E517FD172ABA608D6B34@locati.it -->
+
+Supported in [OpenWRT](https://github.com/openwrt/openwrt/tree/master/target/linux/qoriq) with v5.15 (2023).
+
+Testable in qemu with `qemu-system-ppc64 -M ppce500 -cpu e6500`.
+
+# 32-bit
+
+## Book3S
+
+Bugs semi-regularly reported by Erhard F. on his PowerMac G4 (2023).
+
+Testable in qemu with `qemu-system-ppc -M mac99`.
+
+### 83xx
+
+Still in use by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/) (2023).
+
+## 85xx
+
+Active work being done by Pali Rohár for P2020 (2023).
+
+Support for [new boards added to OpenWRT](https://github.com/openwrt/openwrt/commit/765f66810a3324cc35fa6471ee8eeee335ba8c2b) with v5.15 (2023).
+
+Testable in qemu with `qemu-system-ppc -M ppce500 -cpu e500mc`.
+
+## 8xx
+
+Actively maintained by Christophe.
+
+No qemu support.
+
+### MPC885
+
+Still in use in by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/) (2023).
+
+### MPC866
+
+Was used by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/).
+
+## 40x
+
+Proposed for removal in
+[March 2020](https://lore.kernel.org/linuxppc-dev/40899eb1b8f10da3706acd06c3d46d2418c8886e.1585635837.git.christophe.leroy@c-s.fr/) and
+[December 2020](https://lore.kernel.org/linuxppc-dev/8f378fb93b8b180501443056a4d791b8d8335339.1607519069.git.christophe.leroy@csgroup.eu/),
+no replies from any users.
+
+There was a
+[long thread](https://lore.kernel.org/qemu-devel/20210927044808.73391-1-david@gibson.dropbear.id.au/)
+on the qemu list, which also didn't surface any actual users (2021).
+
+OpenWRT [dropped support in 2019](https://github.com/openwrt/openwrt/commit/406a3826dcbb48b5ea42f2d9e96ff92721a6440a).
+
+## 44x
+
+PPC47x used in some IBM FSPs (2023).
+
+Testable in qemu with `qemu-system-ppc -M bamboo`
