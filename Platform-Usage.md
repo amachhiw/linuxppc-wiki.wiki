@@ -73,7 +73,9 @@ No qemu support.
 
 ## Book3E
 
-In use by Christian Zigotzky on [A-EON AmigaOne X5000](https://lore.kernel.org/all/fc43f9eb-a60f-5c4a-a694-83029234a9c4@xenosoft.de) (2023).
+### 85xx (64-bit)
+
+In use by Christian Zigotzky on [A-EON AmigaOne X5000](https://lore.kernel.org/all/fc43f9eb-a60f-5c4a-a694-83029234a9c4@xenosoft.de) (based on NXP P5020 or P5040)(2023).
 
 PowerPC Laptop folks are [still interested](https://marc.info/?l=qemu-ppc&m=167010779223370) (2023).
 <!-- Message-Id: RMC7QB$5B0997B51DD0E517FD172ABA608D6B34@locati.it -->
@@ -94,7 +96,7 @@ Testable in qemu with `qemu-system-ppc -M mac99`.
 
 Still in use by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/) (2023).
 
-## 85xx
+## 85xx (32-bit)
 
 Active work being done by Pali Rohár for P2020 (2023).
 
