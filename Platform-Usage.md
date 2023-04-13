@@ -88,13 +88,50 @@ Testable in qemu with `qemu-system-ppc64 -M ppce500 -cpu e6500`.
 
 ## Book3S
 
+### powermac
+
 Bugs semi-regularly reported by Erhard F. on his PowerMac G4 (2023).
 
 Testable in qemu with `qemu-system-ppc -M mac99`.
 
-### 83xx
+### 512x
 
+Unknown.
+
+### 52xx
+
+Unknown.
+
+### 82xx
+
+Unknown.
+
+### 83xx
 Still in use by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/) (2023).
+
+### 86xx
+
+Unknown.
+
+### amigaone
+
+Unknown.
+
+### chrp
+
+[Pegasos / Pegasos II machines](https://en.wikipedia.org/wiki/Pegasos).
+
+Boot failure on Pegaos II [reported with no details](https://lore.kernel.org/all/1309126453.3093.1555.camel@localhost/) in 2011.
+
+Boot failure on qemu pegasos2 model [reported](https://lore.kernel.org/all/20210716221159.3587039-1-linux@roeck-us.net/) in 2021.
+
+### embedded6xx
+
+Boot regression on Wii [reported](https://lore.kernel.org/all/YIWNZI4YhFuRZwHg@latitude/) by Jonathan Neuschäfer (2021).
+
+New [RTC driver](https://git.kernel.org/torvalds/c/c636783d594f6cfc95db51c796761719317ce5eb) for Wii & Wii-U added by Emmanuel Gil Peyrot (2021).
+
+Wii-U support [in development](https://patchwork.ozlabs.org/project/linuxppc-dev/list/?series=329083) (2023).
 
 ## 85xx (32-bit)
 
