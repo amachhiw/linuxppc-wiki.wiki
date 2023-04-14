@@ -96,26 +96,52 @@ Testable in qemu with `qemu-system-ppc -M mac99`.
 
 ### 512x
 
-Unknown.
+Freescale/NXP e300 CPUs.
+
+NXP Documentation, [MPC5121e](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/mobilegt-51xx-52xx/32-bit-power-architecture-microcontrollers:MPC5121e),
+[MPC5125](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/mobilegt-51xx-52xx/32-bit-microprocessor:MPC5125).
+
+Last kernel activity `1a4bb93f7955 ("powerpc/512x: add LocalPlus Bus FIFO device driver")` (2015).
+
+NXP [not maintaining Linux for MPC5125](https://community.nxp.com/t5/MPC5xxx/Hi-Linux-version-4-x/m-p/674834).
 
 ### 52xx
 
-Unknown.
+Freescale/NXP 603e CPUs.
+
+NXP Documentation, [MPC5200](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/mobilegt-51xx-52xx/32-bit-microcontrollers:MPC5200),
+[MPC5200B](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/mobilegt-51xx-52xx/32-bit-mcu-for-automotive-consumer-industrial-applications:MPC5200B).
+
+https://en.wikipedia.org/wiki/PowerPC_5000#MPC52xx
+
+Notably used by the [Genesi Efika](https://genesi.company/products/openclient/5200b),
+which was sold as a consumer device [until 2007](https://en.wikipedia.org/wiki/Efika).
+
+Last kernel activity `2bf75084f6d9 ("powerpc/52xx: fix build breakage for MPC5200 LPBFIFO module")` (2013).
 
 ### 82xx
 
-Unknown.
+[NXP Documentation](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/powerquicc-processors:POWERQUICC_HOME#powerquicc-ii-mpc82xx).
+
+Last kernel activity `5d1d67e361ea ("powerpc/82xx: add SPI support for mgcoge")` (2012).
 
 ### 83xx
+
+[NXP Documentation](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/powerquicc-processors:POWERQUICC_HOME#powerquicc-ii-pro-mpc83xx).
+
 Still in use by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/) (2023).
+
+Still used by [Joakim Tjernlund](https://lore.kernel.org/all/1b9d4d586ae7bb5cddbb97fbc9ec7de1c475afee.camel@infinera.com/) (2023).
 
 ### 86xx
 
-Unknown.
+[e600 CPUs](https://en.wikipedia.org/wiki/PowerPC_e600), formerly [74xx](https://en.wikipedia.org/wiki/PowerPC_G4) aka G4.
+
+Last kernel activity `97493e2e9eed ("powerpc/86xx: Add support for Emerson/Artesyn MVME7100")` (2016).
 
 ### amigaone
 
-Unknown.
+Last kernel activity `54b318aa5211 ("powerpc/amigaone: Add platform support for AmigaOne")` (2009).
 
 ### chrp
 
@@ -135,6 +161,8 @@ Wii-U support [in development](https://patchwork.ozlabs.org/project/linuxppc-dev
 
 ## 85xx (32-bit)
 
+[NXP Documentation](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/powerquicc-processors:POWERQUICC_HOME#powerquicc-iii-mpc85xx).
+
 Active work being done by Pali Rohár for P2020 (2023).
 
 Support for [new boards added to OpenWRT](https://github.com/openwrt/openwrt/commit/765f66810a3324cc35fa6471ee8eeee335ba8c2b) with v5.15 (2023).
@@ -142,6 +170,8 @@ Support for [new boards added to OpenWRT](https://github.com/openwrt/openwrt/com
 Testable in qemu with `qemu-system-ppc -M ppce500 -cpu e500mc`.
 
 ## 8xx
+
+[NXP Documentation](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/powerquicc-processors:POWERQUICC_HOME#powerquicc-i-mpc8xx).
 
 Actively maintained by Christophe.
 
