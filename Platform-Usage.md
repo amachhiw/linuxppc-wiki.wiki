@@ -167,6 +167,8 @@ Active work being done by Pali Rohár for P2020 (2023).
 
 Support for [new boards added to OpenWRT](https://github.com/openwrt/openwrt/commit/765f66810a3324cc35fa6471ee8eeee335ba8c2b) with v5.15 (2023).
 
+Some development boards [proposed for removal](https://lore.kernel.org/linuxppc-dev/20230221194637.28436-1-paul.gortmaker@windriver.com/) (2023).
+
 Testable in qemu with `qemu-system-ppc -M ppce500 -cpu e500mc`.
 
 ## 8xx
