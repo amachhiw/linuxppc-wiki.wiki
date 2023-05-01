@@ -56,6 +56,10 @@ Qemu can also run a powernv machine (simulation of bare metal):
 
 https://qemu.readthedocs.io/en/latest/system/ppc/powernv.html
 
+## Network
+
+`-device e1000e,netdev=nic -netdev user,id=nic`
+
 ## KVM issues
 
 If you're using KVM, and see:
