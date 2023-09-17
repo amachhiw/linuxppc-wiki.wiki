@@ -1,0 +1,37 @@
+Who/what/how testing gets done.
+
+| Family    | Platform | CPU    | Endian | Machine      | Whom    | Frequency |
+| ------    | -------- | ---    | ------ | -------      | ----    | --------- |
+| Book3S 64 | pseries  | P8     | Little | LPAR         | mpe     | Regularly |
+| Book3S 64 | pseries  | P8     | Little | qemu         | mpe, GH | Daily     |
+| Book3S 64 | pseries  | P9     | Little | qemu         | mpe, GH | Daily     |
+| Book3S 64 | pseries  | P10    | Little | qemu         | mpe     | Daily     |
+| Book3S 64 | pseries  | P8     | Big    | qemu         | mpe     | Daily     |
+| Book3S 64 | pseries  | P9     | Big    | qemu         | mpe     | Daily     |
+| Book3S 64 | pseries  | P10    | Big    | qemu         | mpe     | Daily     |
+| Book3S 64 | powernv  | P8     | Little | qemu         | mpe, GH | Daily     |
+| Book3S 64 | powernv  | P9     | Little | qemu         | mpe, GH | Daily     |
+| Book3S 64 | powernv  | P10    | Little | qemu         | mpe     | Daily     |
+| Book3S 64 | powernv  | P8     | Big    | qemu         | mpe     | Daily     |
+| Book3S 64 | powernv  | P9     | Big    | qemu         | mpe     | Daily     |
+| Book3S 64 | powernv  | P10    | Big    | qemu         | mpe     | Daily     |
+| Book3S 64 | powernv  | P8     | Little | Tuleta       | mpe     | Regularly |
+| Book3S 64 | powernv  | P9     | Little | Witherspoon  | mpe     | Regularly |
+| Book3S 64 | pseries  | P6     | Big    | LPAR         | mpe     | Regularly |
+| Book3S 64 | pseries  | P7     | Big    | LPAR         | mpe     | Regularly |
+| Book3S 64 | cell     | CBE    | Big    | QS22         | mpe     | Regularly |
+| Book3S 64 | cell     | CBE    | Big    | PS3          | Geoff   | Release   |
+| Book3S 64 | powermac | G5     | Big    | G5 Quad      | mpe     | Weekly    |
+| Book3S 64 | powermac | G5     | Big    | qemu mac99   | mpe, GH | Daily     |
+| Book3S 64 | pasemi   | PA6T   | Big    | Electra?     | mpe     | Sporadic  |
+| Book3E 64 | 85xx     | e6500  | Big    | T4240RDB     | mpe     | Regularly |
+| Book3E 64 | 85xx     | e5500  | Big    | qemu ppce500 | mpe, GH | Daily     |
+| PPC 85xx  | 85xx     | e500mc | Big    | qemu ppce500 | mpe, GH | Daily     |
+| Book3S 32 | powermac | G4     | Big    | Mac Mini     | mpe     | Monthly   |
+| Book3S 32 | powermac | 7400   | Big    | qemu mac99   | mpe, GH | Daily     |
+| Book3S 32 | powermac | 740    | Big    | qemu g3beige | mpe     | Daily     |
+| 44x       | 44x      | 440EP  | Big    | qemu bamboo  | mpe, GH | Daily     |
+
+
+
+GH: Github actions as run by snowpatch and in linuxppc/linux-ci.
