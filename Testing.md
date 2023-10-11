@@ -35,3 +35,10 @@ Who/what/how testing gets done.
 
 
 GH: Github actions as run by snowpatch and in linuxppc/linux-ci.
+
+Meaning of the Frequency:
+ - Daily, every work day.
+ - Regularly, a few times a week.
+ - Weekly, once a week on average.
+ - Release, tested at least once per release cycle.
+ - Sporadic, no fixed schedule.
