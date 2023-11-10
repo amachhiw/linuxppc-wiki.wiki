@@ -20,7 +20,6 @@ Who/what/how testing gets done.
 | Book3S 64 | pseries  | P6     | Big    | LPAR         | mpe     | Regularly |
 | Book3S 64 | pseries  | P7     | Big    | LPAR         | mpe     | Regularly |
 | Book3S 64 | cell     | CBE    | Big    | QS22         | mpe     | ~Regularly~ Broken |
-| Book3S 64 | cell     | CBE    | Big    | PS3          | Geoff   | Release   |
 | Book3S 64 | powermac | G5     | Big    | G5 Quad      | mpe     | Weekly    |
 | Book3S 64 | powermac | G5     | Big    | qemu mac99   | mpe, GH | Daily     |
 | Book3S 64 | pasemi   | PA6T   | Big    | Electra?     | mpe     | Sporadic  |
@@ -31,6 +30,10 @@ Who/what/how testing gets done.
 | Book3S 32 | powermac | 7400   | Big    | qemu mac99   | mpe, GH | Daily     |
 | Book3S 32 | powermac | 740    | Big    | qemu g3beige | mpe     | Daily     |
 | 44x       | 44x      | 440EP  | Big    | qemu bamboo  | mpe, GH | Daily     |
+| Book3S 64 | cell     | CBE    | Big    | PS3          | Geoff   | Release?  |
+| Book3S 32 | powermac | G4     | Big    | G4           | Erhard  | Release?  |
+| Book3S 64 | powermac | G5     | Big    | G5           | Erhard  | Release?  |
+
 
 
 
