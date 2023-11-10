@@ -19,7 +19,7 @@ Who/what/how testing gets done.
 | Book3S 64 | powernv  | P9     | Little | Witherspoon  | mpe     | Regularly |
 | Book3S 64 | pseries  | P6     | Big    | LPAR         | mpe     | Regularly |
 | Book3S 64 | pseries  | P7     | Big    | LPAR         | mpe     | Regularly |
-| Book3S 64 | cell     | CBE    | Big    | QS22         | mpe     | Regularly |
+| Book3S 64 | cell     | CBE    | Big    | QS22         | mpe     | ~Regularly~ Broken |
 | Book3S 64 | cell     | CBE    | Big    | PS3          | Geoff   | Release   |
 | Book3S 64 | powermac | G5     | Big    | G5 Quad      | mpe     | Weekly    |
 | Book3S 64 | powermac | G5     | Big    | qemu mac99   | mpe, GH | Daily     |
