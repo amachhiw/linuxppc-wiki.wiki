@@ -1,5 +1,9 @@
 Who/what/how testing gets done.
 
+This is specifically referring to upstream testing, either linux-next or mainline depending on frequency.
+
+For now the level of testing is unspecified, in some cases it's just boot testing, in other cases also running selftests, LTP etc.
+
 | Family    | Platform | CPU    | Endian | Machine      | Whom    | Frequency |
 | ------    | -------- | ---    | ------ | -------      | ----    | --------- |
 | Book3S 64 | pseries  | P8     | Little | LPAR         | mpe     | Regularly |
