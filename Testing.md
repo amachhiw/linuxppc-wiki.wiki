@@ -33,10 +33,11 @@ For now the level of testing is unspecified, in some cases it's just boot testin
 | Book3S 32 | powermac | G4     | Big    | Mac Mini     | mpe     | Monthly   |
 | Book3S 32 | powermac | 7400   | Big    | qemu mac99   | mpe, GH | Daily     |
 | Book3S 32 | powermac | 740    | Big    | qemu g3beige | mpe     | Daily     |
-| 44x       | 44x      | 440EP  | Big    | qemu bamboo  | mpe, GH | Daily     |
+| 44x       | Bamboo   | 440EP  | Big    | qemu bamboo  | mpe, GH | Daily     |
 | Book3S 64 | cell     | CBE    | Big    | PS3          | Geoff   | Release?  |
 | Book3S 32 | powermac | G4     | Big    | G4           | Erhard  | Release?  |
 | Book3S 64 | powermac | G5     | Big    | G5           | Erhard  | Release?  |
+| 44x       | FSP2     | 476FPE | Big    | FSP2         | Eddie James | Sporadic |
 
 
 
