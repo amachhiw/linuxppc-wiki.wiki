@@ -38,6 +38,9 @@ For now the level of testing is unspecified, in some cases it's just boot testin
 | Book3S 32 | powermac | G4     | Big    | G4           | Erhard  | Release?  |
 | Book3S 64 | powermac | G5     | Big    | G5           | Erhard  | Release?  |
 | 44x       | FSP2     | 476FPE | Big    | FSP2         | Eddie James | Sporadic |
+| 8xx       | MCR1G board | 866 | Big    | MCR1G board | chleroy | Release+Sporadic |
+| 8xx       | CMPC885 board | 885 | Big  | CMPC885 board | chleroy | Release+Sporadic |
+| Book3S 32 | CMPCPRO board | 8321E | Big | CMPCPRO board | chleroy | Release+Sporadic |
 
 
 
