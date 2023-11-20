@@ -41,11 +41,22 @@ For now the level of testing is unspecified, in some cases it's just boot testin
 | 8xx       | MCR1G board | 866 | Big    | MCR1G board | chleroy | Release+Sporadic |
 | 8xx       | CMPC885 board | 885 | Big  | CMPC885 board | chleroy | Release+Sporadic |
 | Book3S 32 | CMPCPRO board | 8321E | Big | CMPCPRO board | chleroy | Release+Sporadic |
+| Book3S 64 | pseries  | P10    | Little | LPAR         | Sachin     | Daily + |
+| Book3S 64 | pseries  | P9     | Little | LPAR         | Sachin     | Daily +|
+| Book3S 64 | pseries  | P8     | Little | LPAR         | Sachin     | Daily +|
+| Book3S 64 | powernv  | P8     | Little | Tuleta       | Sachin     | Weekly +|
+
 
 
 
 
 GH: Github actions as run by snowpatch and in linuxppc/linux-ci.
+
+(+) Boot + tests. Test coverage based on [avocado-misc-tests](https://github.com/sacsant/avocado-misc-tests/tree/ci)
+ - [P8 LPAR bucket](https://github.com/sacsant/tests/blob/master/config/tests/host/korg_P8_lpar.cfg)
+ - [P9 LPAR bucket](https://github.com/sacsant/tests/blob/master/config/tests/host/korg_P9_lpar.cfg)
+ - [P10 LPAR bucket](https://github.com/sacsant/tests/blob/master/config/tests/host/korg_P10_lpar.cfg)
+
 
 Meaning of the Frequency:
  - Daily, every work day.
