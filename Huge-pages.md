@@ -14,7 +14,7 @@ graph LR
 
 A --> B -->C --> D --> E
 ```
-**hash 64k hugepage**
+**hash 64k hugepage 16M/16G**
 ```mermaid
 graph LR
     A[Full table covering 4PB]
@@ -36,7 +36,7 @@ graph LR
 A --> B -->C --> D --> E
 ```
 
-**hash 4k hugepage**
+**hash 4k hugepage 16M/16G**
 ```mermaid
 graph LR
     A[Full table covering 64TB]
@@ -46,7 +46,7 @@ graph LR
 
 A --> B -->C --> D
 ```
-**radix 64k/radix hugepage**
+**radix 64k/radix hugepage 2M**
 ```mermaid
 graph LR
     A[Full table covering 4PB]
@@ -58,7 +58,7 @@ graph LR
 A --> B -->C --> D --> E
 ```
 
-**radix 4k/radix hugepage**
+**radix 4k/radix hugepage 2M**
 ```mermaid
 graph LR
     A[Full table covering 4PB]
@@ -82,8 +82,12 @@ A --> B -->C
 ```
 # nohash 64
 **e500 4K**
+**e500 hugepage**
 # nohash 32
+**e500 4K**
+**e500 hugepage**
 **8xx 4K**
+**8xx hugepage**
 TBD
 **8xx 16K**
 TBD
