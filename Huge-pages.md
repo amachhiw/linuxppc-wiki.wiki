@@ -45,3 +45,28 @@ graph LR
 
 A --> B -->C --> D
 ```
+# radix 64k/radix hugepage
+```mermaid
+graph LR
+    A[Full table covering 4PB]
+    B[pgd covering 512GB]
+    C[pud covering 1GB]
+    D[pmd/hugepte covering 2M]
+    E[pte covering 64K]
+
+A --> B -->C --> D --> E
+```
+
+# radix 4k/radix hugepage
+```mermaid
+graph LR
+    A[Full table covering 4PB]
+    B[pgd covering 512GB]
+    C[pud covering 1GB]
+    D[pmd/hugepte covering 2M]
+    E[pte covering 4K]
+
+A --> B -->C --> D --> E
+```
+
+
