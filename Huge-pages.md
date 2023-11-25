@@ -70,9 +70,23 @@ graph LR
 A --> B -->C --> D --> E
 ```
 # Book3s32
-**hash pagesize?**
+**hash 4K**
+```mermaid
+graph LR
+    A[Full table covering 4PB]
+    B[pgd covering 512GB]
+    C[pte covering 4K]
+    
+
+A --> B -->C
+```
 # nohash 64
-**e500** (pagesize?
+**e500 4K**
 # nohash 32
-**8xx**
-**4xx**
+**8xx 4K**
+**8xx 16K**
+**4xx 4K**
+**4xx 16K**
+**4xx 16K**
+**4xx 256K**
+
