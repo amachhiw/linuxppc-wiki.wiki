@@ -1,3 +1,47 @@
 Various powerpc platforms use non-standard page sizes, aka. huge pages.
 
 Details TBD :smiley_cat: 
+
+# hash 64k
+```mermaid
+graph LR
+    A[Full table covering 4PB]
+    B[pgd covering 16TB]
+    C[pud covering 16GB]
+    D[pmd covering  16M]
+    E[pte covering 64K]
+
+A --> B -->C --> D --> E
+```
+# hash 64k hugepage
+```mermaid
+graph LR
+    A[Full table covering 4PB]
+    B[pgd covering 16TB]
+    C[pud covering 16GB]
+    D[hugepte covering  16M]
+
+A --> B -->C --> D
+```
+# hash 4k
+```mermaid
+graph LR
+    A[Full table covering 64TB]
+    B[pgd covering 128GB]
+    C[pud covering 256M]
+    D[pmd covering  2M]
+    E[pte covering 4K]
+
+A --> B -->C --> D --> E
+```
+
+# hash 4k hugepage 
+```mermaid
+graph LR
+    A[Full table covering 64TB]
+    B[pgd covering 128GB]
+    C[hugepd covering 256M]
+    D[hugepte covering  16M]
+
+A --> B -->C --> D
+```
