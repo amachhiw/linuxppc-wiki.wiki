@@ -46,7 +46,7 @@ graph LR
 
 A --> B -->C --> D
 ```
-**radix 64k/radix hugepage 2M**
+**radix 64k/radix hugepage 2M/1G**
 ```mermaid
 graph LR
     A[Full table covering 4PB]
@@ -58,7 +58,7 @@ graph LR
 A --> B -->C --> D --> E
 ```
 
-**radix 4k/radix hugepage 2M**
+**radix 4k/radix hugepage 2M/1G**
 ```mermaid
 graph LR
     A[Full table covering 4PB]
