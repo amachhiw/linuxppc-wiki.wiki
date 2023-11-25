@@ -70,6 +70,9 @@ graph LR
 A --> B -->C --> D --> E
 ```
 # Book3s32
+**hash pagesize?**
 # nohash 64
+**e500** (pagesize?
 # nohash 32
-
+**8xx**
+**4xx**
