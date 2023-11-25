@@ -73,8 +73,8 @@ A --> B -->C --> D --> E
 **hash 4K**
 ```mermaid
 graph LR
-    A[Full table covering 4PB]
-    B[pgd covering 512GB]
+    A[Full table covering 4G]
+    B[pgd covering 4M]
     C[pte covering 4K]
     
 
@@ -84,9 +84,20 @@ A --> B -->C
 **e500 4K**
 # nohash 32
 **8xx 4K**
+TBD
 **8xx 16K**
+TBD
 **4xx 4K**
+TBD
 **4xx 16K**
-**4xx 16K**
+TBD
 **4xx 256K**
+```mermaid
+graph LR
+    A[Full table covering 16G]
+    B[pgd covering 2M]
+    C[pte covering 256K]
+    
 
+A --> B -->C
+```
