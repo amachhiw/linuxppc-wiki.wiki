@@ -2,7 +2,8 @@ Various powerpc platforms use non-standard page sizes, aka. huge pages.
 
 Details TBD :smiley_cat: 
 
-# hash 64k
+# Book3s64
+## hash 64k
 ```mermaid
 graph LR
     A[Full table covering 4PB]
@@ -13,7 +14,7 @@ graph LR
 
 A --> B -->C --> D --> E
 ```
-# hash 64k hugepage
+## hash 64k hugepage
 ```mermaid
 graph LR
     A[Full table covering 4PB]
@@ -23,7 +24,7 @@ graph LR
 
 A --> B -->C --> D
 ```
-# hash 4k
+## hash 4k
 ```mermaid
 graph LR
     A[Full table covering 64TB]
@@ -35,7 +36,7 @@ graph LR
 A --> B -->C --> D --> E
 ```
 
-# hash 4k hugepage 
+## hash 4k hugepage 
 ```mermaid
 graph LR
     A[Full table covering 64TB]
@@ -45,7 +46,7 @@ graph LR
 
 A --> B -->C --> D
 ```
-# radix 64k/radix hugepage
+## radix 64k/radix hugepage
 ```mermaid
 graph LR
     A[Full table covering 4PB]
@@ -57,7 +58,7 @@ graph LR
 A --> B -->C --> D --> E
 ```
 
-# radix 4k/radix hugepage
+## radix 4k/radix hugepage
 ```mermaid
 graph LR
     A[Full table covering 4PB]
