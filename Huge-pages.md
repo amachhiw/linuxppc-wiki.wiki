@@ -82,19 +82,60 @@ A --> B -->C
 ```
 # nohash 64
 **e500 4K**
-**e500 hugepage**
+```mermaid
+graph LR
+    A[Full table covering 64T]
+    B[pgd covering 128GB]
+    C[pud covering 265M]
+    D[pmd covering  2M]
+    E[pte covering 4K]
+
+A --> B -->C --> D --> E
+```
+**e500 hugepage 4M**
+```mermaid
+graph LR
+    A[Full table covering 64T]
+    B[pgd covering 128GB]
+    C[hugepd covering 265M]
+    D[hugepte covering 4M]
+
+A --> B -->C --> D
+```
 # nohash 32
 **e500 4K**
+
 **e500 hugepage**
+
 **8xx 4K**
-**8xx hugepage**
-TBD
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[pte covering 4K]
+    
+
+A --> B -->C
+```
+
 **8xx 16K**
 TBD
+
+**8xx hugepage 512K**
+TBD
+
+**8xx hugepage 8M**
+TBD
+
 **4xx 4K**
 TBD
+
 **4xx 16K**
 TBD
+
+**4xx 64K**
+TBD
+
 **4xx 256K**
 ```mermaid
 graph LR
