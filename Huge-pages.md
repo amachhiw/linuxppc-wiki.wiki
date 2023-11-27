@@ -14,6 +14,19 @@ graph LR
 
 A --> B -->C --> D --> E
 ```
+**Direct Map**
+TBD
+
+**VMAP**
+TBD
+
+**IOMAP**
+TBD
+
+**VMEMMAP**
+TBD
+
+
 **hash 64k hugepage 16M/16G**
 ```mermaid
 graph LR
