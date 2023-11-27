@@ -15,16 +15,16 @@ graph LR
 A --> B -->C --> D --> E
 ```
 **Direct Map**
-TBD
+No linux kernel page table. Hash page table entries are directly created with 16M page size if available.
 
 **VMAP**
-TBD
+64K page size as show above with Linux page table
 
 **IOMAP**
-TBD
+64K page size as shown above with Linux page table
 
 **VMEMMAP**
-TBD
+No Linux kernel page table. Hash page table entries are directly created with 16M page size if available
 
 
 **hash 64k hugepage 16M/16G**
