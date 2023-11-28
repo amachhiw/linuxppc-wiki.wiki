@@ -157,6 +157,8 @@ A --> B -->C --> D
 
 **VMAP/IOMAP**
 512K page size
+
+The mapping of these hugepage sizes are shown below.
 ```
 
 **8xx 4K**
@@ -219,11 +221,15 @@ A --> B -->C
 graph LR
     A[Full table covering 4G]
     B[pgd covering 4M]
-    C[hugepd covering 8M]
-    D[hugepte covering 8M]
+    C[pgd covering 4M]
+
+    D[hugepd covering 8M]
+    E[hugepte covering 8M]
     
 
-A --> B -->C -->D
+A --> B -->D -->E
+C -->D 
+
 ```
 
 ## 4xx
