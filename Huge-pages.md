@@ -145,9 +145,19 @@ graph LR
 A --> B -->C --> D
 ```
 # nohash 32
+## e500
 **e500 4K**
 
 **e500 hugepage**
+
+## 8xx
+```
+**Linear RAM Map**
+8M complemented by 512k pages.
+
+**VMAP/IOMAP**
+512K page size
+```
 
 **8xx 4K**
 ```mermaid
@@ -216,6 +226,7 @@ graph LR
 A --> B -->C -->D
 ```
 
+## 4xx
 **4xx 4K**
 TBD
 
