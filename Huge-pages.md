@@ -161,13 +161,60 @@ A --> B -->C
 ```
 
 **8xx 16K**
-TBD
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[pte covering 16K - 4x 4k HW entries]
+    
 
-**8xx hugepage 512K**
-TBD
+A --> B -->C
+```
+
+**8xx 4k hugepage 16K**
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[4 consecutive pte covering 4K each]
+    
+
+A --> B -->C
+```
+
+**8xx 4k hugepage 512K**
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[128 consecutive pte covering 4K each]
+    
+
+A --> B -->C
+```
+
+**8xx 16k hugepage 512K**
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[32 consecutive pte covering 16K each - 32x 4x 4k HW entries]
+    
+
+A --> B -->C
+```
 
 **8xx hugepage 8M**
-TBD
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[hugepd covering 8M]
+    D[hugepte covering 8M]
+    
+
+A --> B -->C -->D
+```
 
 **4xx 4K**
 TBD
