@@ -116,7 +116,7 @@ A --> B -->C
 **DirectMAP using Block Address Translation (BAT) (from 128KB -> 256MB)**
 Details of BAT can be found in https://github.com/linuxppc/public-docs/blob/main/ISA/PowerPC_Assembly_IBM_Programming_Environment_2.3.pdf  section 7.4
 
-**vmemmap is also mapped via BAT**
+**memmap is also mapped via BAT (only supports FLATMEM)**
 
 **vmap/iomap are mapped like the page table above and use size 4K.
 
