@@ -245,8 +245,8 @@ TBD
 **4xx 256K**
 ```mermaid
 graph LR
-    A[Full table covering 16G]
-    B[pgd covering 2M]
+    A[Full table covering 4G]
+    B[pgd covering 4G]
     C[pte covering 256K]
     
 
