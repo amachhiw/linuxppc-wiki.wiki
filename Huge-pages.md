@@ -7,10 +7,10 @@ Details TBD :smiley_cat:
 ```mermaid
 graph LR
     A[Full table covering 4PB]
-    B[pgd covering 16TB]
-    C[pud covering 16GB]
-    D[pmd covering  16M]
-    E[pte covering 64K]
+    B[pgd entry covering 16TB]
+    C[pud entry covering 16GB]
+    D[pmd entry covering 16M]
+    E[pte entry covering 64K]
 
 A --> B -->C --> D --> E
 ```
@@ -26,14 +26,16 @@ No linux kernel page table. Hash page table entries are directly created with 16
 **VMEMMAP**
 No Linux kernel page table. Hash page table entries are directly created with 16M page size if available
 
+**64K Linux page size with 4K hash pte page size**
+We support that by having a large pte_page or level 0 page table.Some portion of the level 0 table is used to store the slot information of the 4k hash page table entry currently inserted into the hash page table. (for more details hash_64k.c:__hash_page_4k())
 
 **hash 64k hugepage 16M/16G**
 ```mermaid
 graph LR
     A[Full table covering 4PB]
-    B[pgd covering 16TB]
-    C[pud covering 16GB]
-    D[hugepte covering  16M]
+    B[pgd entry covering 16TB]
+    C[pud entry covering 16GB]
+    D[hugepte entry covering 16M]
 
 A --> B -->C --> D
 ```
