@@ -72,6 +72,19 @@ graph LR
 
 A --> B -->C --> D --> E
 ```
+```
+**Direct Map**
+Linux page table is created with a page size limited by memory block size (unit of memory hotplug). ie, if memory block size is 256MB,
+then direct map will be created in the above format with a page size of 2M.
+
+**VMAP**
+We support 2M/64K mapping 
+
+**IOMAP**
+We support 2M/64K mapping
+
+**VMEMMAP**
+Can be mapped using 2M or 64K page size. Altmap needs to ensure that the vmemmap area falls within the altmap region. 
 
 **radix 4k/radix hugepage 2M/1G**
 ```mermaid
