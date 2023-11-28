@@ -234,13 +234,40 @@ C -->D
 
 ## 4xx
 **4xx 4K**
-TBD
+
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[pte covering 4K]
+    
+
+A --> B -->C
+```
 
 **4xx 16K**
-TBD
+
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 64M]
+    C[pte covering 16K]
+    
+
+A --> B -->C
+```
 
 **4xx 64K**
-TBD
+
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 1G]
+    C[pte covering 64K]
+    
+
+A --> B -->C
+```
 
 **4xx 256K**
 ```mermaid
