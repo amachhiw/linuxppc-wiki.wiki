@@ -14,6 +14,7 @@ graph LR
 
 A --> B -->C --> D --> E
 ```
+```
 **Direct Map**
 No linux kernel page table. Hash page table entries are directly created with 16M page size if available.
 
@@ -28,7 +29,7 @@ No Linux kernel page table. Hash page table entries are directly created with 16
 
 **64K Linux page size with 4K hash pte page size**
 We support that by having a large pte_page or level 0 page table.Some portion of the level 0 table is used to store the slot information of the 4k hash page table entry currently inserted into the hash page table. (for more details hash_64k.c:__hash_page_4k())
-
+```
 **hash 64k hugepage 16M/16G**
 ```mermaid
 graph LR
@@ -85,8 +86,9 @@ We support 2M/64K mapping
 
 **VMEMMAP**
 Can be mapped using 2M or 64K page size. Altmap needs to ensure that the vmemmap area falls within the altmap region. 
-
+```
 **radix 4k/radix hugepage 2M/1G**
+
 ```mermaid
 graph LR
     A[Full table covering 4PB]
