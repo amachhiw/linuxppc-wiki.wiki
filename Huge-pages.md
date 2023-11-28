@@ -233,6 +233,8 @@ C -->D
 ```
 
 ## 4xx
+**No HugeTLBFS support**
+
 **4xx 4K**
 
 ```mermaid
