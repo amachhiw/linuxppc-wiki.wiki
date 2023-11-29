@@ -125,7 +125,7 @@ Details of BAT can be found in https://github.com/linuxppc/public-docs/blob/main
 ```
 
 # nohash 64
-**e500 4K**
+**e5500/e6500 4K**
 ```mermaid
 graph LR
     A[Full table covering 64T]
@@ -136,7 +136,7 @@ graph LR
 
 A --> B -->C --> D --> E
 ```
-**e500 hugepage 4M**
+**e5500/e6500 hugepage 4M**
 ```mermaid
 graph LR
     A[Full table covering 64T]
