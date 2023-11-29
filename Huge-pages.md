@@ -152,18 +152,26 @@ A --> B -->C --> D
 
 ## 8xx
 ```
+The 8xx supports 4 page sizes: 4k, 16k, 512k and 8M.
+
 **Linear RAM Map**
 8M complemented by 512k pages.
 
 **VMAP/IOMAP**
 512K page size
+```
 
 8xx uses a two-level tree. TLB Misses are handled through HW pagewalk assistance, leading to the following constraints:
-- Level 1 table (PGD) always has 1024 entries each covering 4M, regardless of regular page size
+- Level 1 table (PGD) always has 1024 entries each covering 4M, regardless of page size
 - Level 2 table (PTE) always has 1024 entries each covering 4K, regardless of page size
 
+For 16K pages, there must always be 4 identical consecutive entries. They are flagged 16K so that once the TLB is loaded it covers the full page but when a TLB miss is hit, the HW assistance will read the entry matching the 4k quarter of that 16K page that was hit.
+
+For 512K pages, when the level 1 entry is flagged 512K, the HW assistance requires 8 entries spread in the level 2 table. However, this would require the entire page table to be filled with only 512K pages. In order to mix all page sizes in a page table, regular level 1 entries are used, therefore the HW assistance will hit anywhere in the page table so we need 128 (4k PAGESIZE) or 32 (16k PAGESIZE) identical consecutive PTEs. Then the SW flag in the PTE that flags a 512K page is copied by the TLB miss handled into level 1 entry while loading the TLB.
+
+For 8M pages, the level 1 entry is flagged 8M, this not a problem because PGD entries cover 4M so there can't be another type of page in the same coverage. Then the HW assistance will hit at a single address for level-2 entry. So we use a huge page directory (hugepd) that has a single entry. That hugepd is pointed by two consecutive PGD entries.
+
 The mapping of these hugepage sizes are shown below.
-```
 
 **8xx 4K**
 ```mermaid
