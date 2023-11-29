@@ -128,7 +128,7 @@ Details of BAT can be found in https://github.com/linuxppc/public-docs/blob/main
 graph LR
     A[Full table covering 64T]
     B[pgd covering 128GB]
-    C[pud covering 265M]
+    C[pud covering 256M]
     D[pmd covering  2M]
     E[pte covering 4K]
 
@@ -139,7 +139,7 @@ A --> B -->C --> D --> E
 graph LR
     A[Full table covering 64T]
     B[pgd covering 128GB]
-    C[hugepd covering 265M]
+    C[hugepd covering 256M]
     D[hugepte covering 4M]
 
 A --> B -->C --> D
