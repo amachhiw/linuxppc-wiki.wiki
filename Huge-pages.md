@@ -233,7 +233,59 @@ C -->D
 ```
 
 ## 4xx
+```
 **No HugeTLBFS support**
+
+```
+
+**40x**
+** DirectMap** 
+
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[4 consecutive 4M pte covering with 16M Largepage]
+     
+A --> B
+```
+or
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[huge pte entry covering 4M]
+     
+A --> B
+```
+
+**memap is flatmem**
+**vmap/iomap**
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[pte covering 4K]
+    
+
+A --> B -->C
+```
+
+**44x**
+```
+**DirectMap** 
+No Linux page table 256MB TLB entries bolted.
+No hugetlbfs
+```
+**memap is flatmem**
+**vmap/iomap**
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[pte covering 4K]
+    
+
+A --> B -->C
+```
 
 **4xx 4K**
 
@@ -247,7 +299,7 @@ graph LR
 A --> B -->C
 ```
 
-**4xx 16K**
+**44x 16K**
 
 ```mermaid
 graph LR
@@ -259,7 +311,7 @@ graph LR
 A --> B -->C
 ```
 
-**4xx 64K**
+**44x 64K**
 
 ```mermaid
 graph LR
@@ -271,7 +323,7 @@ graph LR
 A --> B -->C
 ```
 
-**4xx 256K**
+**44x 256K**
 ```mermaid
 graph LR
     A[Full table covering 4G]
