@@ -3,17 +3,22 @@ Various powerpc platforms use non-standard page sizes, aka. huge pages.
 Details TBD :smiley_cat: 
 
 # Book3s64
-**hash 64k**
+**hash 64k and hugepage 16M/16G**
 ```mermaid
 graph LR
     A[Full table covering 4PB]
     B[pgd entry covering 16TB]
     C[pud entry covering 16GB]
-    D[pmd entry covering 16M]
-    E[pte entry covering 64K]
+    D[huge pte entry covering 16G]
+    E[pmd entry covering 16M]
+    F[huge pte entry covering 16M]
+    G[pte entry covering 64K]
 
-A --> B -->C --> D --> E
+A --> B --> C & D
+C --> E & F
+E --> G
 ```
+
 ```
 **Direct Map**
 No linux kernel page table. Hash page table entries are directly created with 16M page size if available.
@@ -30,37 +35,26 @@ No Linux kernel page table. Hash page table entries are directly created with 16
 **64K Linux page size with 4K hash pte page size**
 We support that by having a large pte_page or level 0 page table.Some portion of the level 0 table is used to store the slot information of the 4k hash page table entry currently inserted into the hash page table. (for more details hash_64k.c:__hash_page_4k())
 ```
-**hash 64k hugepage 16M/16G**
-```mermaid
-graph LR
-    A[Full table covering 4PB]
-    B[pgd entry covering 16TB]
-    C[pud entry covering 16GB]
-    D[hugepte entry covering 16M]
 
-A --> B -->C --> D
-```
-**hash 4k**
+**hash 4k and hugepage 16M/16G**
 ```mermaid
 graph LR
     A[Full table covering 64TB]
     B[pgd covering 128GB]
-    C[pud covering 256M]
-    D[pmd covering  2M]
-    E[pte covering 4K]
+    C[hugepd covering 128GB]
+    D[hugepte covering 16G]
+    E[pud covering 256M]
+    F[hugepd covering 256M]
+    G[hugepte covering 16M ]
+    H[pmd covering  2M]
+    I[pte covering 4K]
 
-A --> B -->C --> D --> E
-```
+A --> B & C 
+C --> D
+B --> E & F
+F --> G
+E --> H --> I
 
-**hash 4k hugepage 16M/16G**
-```mermaid
-graph LR
-    A[Full table covering 64TB]
-    B[pgd covering 128GB]
-    C[hugepd covering 256M]
-    D[hugepte covering  16M]
-
-A --> B -->C --> D
 ```
 **radix 64k/radix hugepage 2M/1G**
 ```mermaid
@@ -68,10 +62,14 @@ graph LR
     A[Full table covering 4PB]
     B[pgd covering 512GB]
     C[pud covering 1GB]
-    D[pmd/hugepte covering 2M]
+    G[hugepte covering 1G]
+    D[pmd covering 2M]
     E[pte covering 64K]
+    F[hugepte covering 2M]
 
-A --> B -->C --> D --> E
+A --> B -->C & G
+C --> D & F
+D --> E
 ```
 ```
 **Direct Map**
@@ -94,10 +92,14 @@ graph LR
     A[Full table covering 4PB]
     B[pgd covering 512GB]
     C[pud covering 1GB]
-    D[pmd/hugepte covering 2M]
+    F[hugepte covering 1G]
+    D[pmd covering 2M]
+    G[hugepte covering 2M]
     E[pte covering 4K]
 
-A --> B -->C --> D --> E
+A --> B -->C  & F
+C --> D & G 
+D --> E
 ```
 # Book3s32
 **hash 4K**
