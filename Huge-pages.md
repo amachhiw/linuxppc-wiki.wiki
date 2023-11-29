@@ -158,6 +158,10 @@ A --> B -->C --> D
 **VMAP/IOMAP**
 512K page size
 
+8xx uses a two-level tree. TLB Misses are handled through HW pagewalk assistance, leading to the following constraints:
+- Level 1 table (PGD) always has 1024 entries each covering 4M, regardless of regular page size
+- Level 2 table (PTE) always has 1024 entries each covering 4K, regardless of page size
+
 The mapping of these hugepage sizes are shown below.
 ```
 
@@ -165,72 +169,31 @@ The mapping of these hugepage sizes are shown below.
 ```mermaid
 graph LR
     A[Full table covering 4G]
-    B[pgd covering 4M]
-    C[pte covering 4K]
-    
+    B[pgd entry covering 4M]
+    C[pte covering one 4K page]
+    D[4 consecutive pte covering one 16K hugepage]
+    E[128 consecutive pte covering one 512K hugepage]
+    F[pgd entry covering 4M]
+    G[pgd entry covering 4M]
+    H[hugepd with one hugepte covering one 8M hugepage]
 
-A --> B -->C
+A --> B --> C & D & E
+A --> F & G --> H
 ```
 
 **8xx 16K**
 ```mermaid
 graph LR
     A[Full table covering 4G]
-    B[pgd covering 4M]
-    C[pte covering 16K - 4x 4k HW entries]
-    
+    B[pgd entry covering 4M]
+    C[pte covering one 16K page]
+    E[32 consecutive pte covering one 512K hugepage]
+    F[pgd entry covering 4M]
+    G[pgd entry covering 4M]
+    H[hugepd with one hugepte covering one 8M hugepage]
 
-A --> B -->C
-```
-
-**8xx 4k hugepage 16K**
-```mermaid
-graph LR
-    A[Full table covering 4G]
-    B[pgd covering 4M]
-    C[4 consecutive pte covering 4K each]
-    
-
-A --> B -->C
-```
-
-**8xx 4k hugepage 512K**
-```mermaid
-graph LR
-    A[Full table covering 4G]
-    B[pgd covering 4M]
-    C[128 consecutive pte covering 4K each]
-    
-
-A --> B -->C
-```
-
-**8xx 16k hugepage 512K**
-```mermaid
-graph LR
-    A[Full table covering 4G]
-    B[pgd covering 4M]
-    C[32 consecutive pte covering 16K each - 32x 4x 4k HW entries]
-    
-
-A --> B -->C
-```
-
-**8xx hugepage 8M**
-```mermaid
-graph LR
-    A[Full table covering 4G]
-    B[pgd covering 4M]
-    C[pgd covering 4M]
-
-    D[hugepd covering 8M]
-    E[hugepte covering 8M]
-    
-
-A --> B -->D -->E
-C -->D
-A -->C 
-
+A --> B --> C & E
+A --> F & G --> H
 ```
 
 ## 4xx
