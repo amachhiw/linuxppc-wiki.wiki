@@ -126,32 +126,40 @@ Details of BAT can be found in https://github.com/linuxppc/public-docs/blob/main
 
 # nohash 64
 **e5500/e6500 4K**
+**e5500/e6500 hugepage 4M**
+```
+DirectMap is bolted TLB entries 
+```
+
 ```mermaid
 graph LR
     A[Full table covering 64T]
     B[pgd covering 128GB]
     C[pud covering 256M]
-    D[pmd covering  2M]
-    E[pte covering 4K]
+    D[hugepud covering 256M]
+    E[pmd covering  2M]
+    F[pte covering 4K]
+    G[hugepte covering 4M]
 
-A --> B -->C --> D --> E
+A --> B --> C & D
+C --> E --> F
+D --> G
 ```
-**e5500/e6500 hugepage 4M**
-```mermaid
-graph LR
-    A[Full table covering 64T]
-    B[pgd covering 128GB]
-    C[hugepd covering 256M]
-    D[hugepte covering 4M]
 
-A --> B -->C --> D
-```
 # nohash 32
 ## e500
 **e500 4K**
+**e500 hugepage with (large physical address support) PHYS_64BIT**
 
-**e500 hugepage**
+```mermaid
+graph LR
+    A[Full table covering 4G]
+    B[pgd covering 4M]
+    C[pte covering 4K]
+    D[hugepte covering 4M]   
 
+A --> B --> C & D
+```
 ## 8xx
 ```
 The 8xx supports 4 page sizes: 4k, 16k, 512k and 8M.
@@ -161,6 +169,9 @@ The 8xx supports 4 page sizes: 4k, 16k, 512k and 8M.
 
 **VMAP/IOMAP**
 512K page size
+
+**HugetTLBFS**
+512K
 ```
 
 8xx uses a two-level tree. TLB Misses are handled through HW pagewalk assistance, leading to the following constraints:
