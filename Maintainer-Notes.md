@@ -1,0 +1,1 @@
+Notes about various maintainer things.
