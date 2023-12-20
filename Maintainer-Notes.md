@@ -2,6 +2,8 @@ Notes about various maintainer things.
 
 See the [Pull Request How-to](https://github.com/linuxppc/wiki/wiki/Pull-Request-How%E2%80%90to).
 
+See [Applying Patches](https://github.com/linuxppc/wiki/wiki/Applying-Patches).
+
 # Repositories
 
 Information about the various powerpc repositories.
