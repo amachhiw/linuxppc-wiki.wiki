@@ -25,6 +25,7 @@ Explanation of patch statuses we use:
  - "Not Applicable" for patches for another project entirely (eg. qemu).
  - "Changes Requested" if a discussion (on or off list)  has led to a new version of the patch/series being requested.
  - "Superseded" if a newer version has been posted.
+ - "RFC" for patches that are explicitly or implicitly an RFC and are not intended to be applied as-is.
  - "Rejected" for patches that have been rejected outright.
   
 :star2: Note that some of the patchwork state managment can be automated using mricon's
