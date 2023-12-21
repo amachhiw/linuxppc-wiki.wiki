@@ -120,6 +120,13 @@ test builds and send emails for the branches on kernel.org.
 The `merge-test` branch should be updated whenever patches are added to
 `fixes-test` or `next-test`, see below.
 
+The `merge-test` branch should be pushed to the `gh-ci` remote, that will
+trigger github actions to build, results can be seen [here](https://github.com/
+linuxppc/linux-ci/actions).
+
+Note that the `merge` branch is used as the basis for the snowpatch checks that
+are run via patchwork.
+
 ## Branches
 
 Where should patches be applied?
