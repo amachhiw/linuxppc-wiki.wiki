@@ -4,6 +4,53 @@ See the [Pull Request How-to](https://github.com/linuxppc/wiki/wiki/Pull-Request
 
 See [Applying Patches](https://github.com/linuxppc/wiki/wiki/Applying-Patches).
 
+# General maintainer tasks
+
+In no particular order:
+ - Monitoring the ppc mailing list for incoming patches and discussions.
+   - Note that maintainers don't have to answer every mail, other community members are also expected to contribute via reviews etc.
+ - Responding to other maintainers who have queries about powerpc.
+ - Providing acks for cross-architecture/generic series' that touch powerpc.
+ - Responding to security issues and embargoes.
+
+# Patchwork
+
+Patches are tracked in the [LinuxPPC Patchwork](https://patchwork.ozlabs.org/project/linuxppc-dev/list/).
+
+Explanation of patch statuses we use:
+
+ - "Under Review" for patches that are being reviewed/tested. Usually set when patches are applied to `next-test` or `fixes-test`.
+ - "Accepted" once patches have been merged into `next` or `fixes`.
+ - "Handled Elsewhere" for patches that will be processed by another maintainer.
+ - "Not Applicable" for patches for another project entirely (eg. qemu).
+ - "Changes Requested" if a discussion (on or off list)  has led to a new version of the patch/series being requested.
+ - "Superseded" if a newer version has been posted.
+ - "Rejected" for patches that have been rejected outright.
+  
+:star2: Note that some of the patchwork state managment can be automated using mricon's
+patchwork bot, mpe has a TODO to set that up.
+
+There is [a script](https://github.com/mpe/misc-scripts/blob/master/patchwork/pw-state)
+which can help setting patch state from the command line.
+
+It can read message ids on stdin and set their patchwork state. For example to set messages as "Handled Elsewhere":
+
+```
+$ notmuch search --output=messages tag:pw.other and not tag:pw.done | pw-state handled-elsewhere -m
+```
+
+It can also process a range of git commits which have `Link:` tags recording the
+original message-id, and set the state for the corresponding patch:
+
+```
+$ pw-state accepted next-base..next
+Commits to modify:
+9ec1d7486e25 David Heidelberg    (HEAD -> next-test, next) powerpc/fsl: Fix fsl,tmu-calibration to match the schema
+Continue y/n? y
+OK set state to Accepted for powerpc/fsl: Fix fsl,tmu-calibration to match the schema (20231212184515.82886-2-david@ixit.cz)
+$
+```
+
 # Repositories
 
 Information about the various powerpc repositories.
