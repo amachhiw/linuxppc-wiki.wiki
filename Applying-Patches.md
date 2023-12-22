@@ -153,7 +153,7 @@ into `fixes` with:
 ```
 $ cd ~/src/linux-upstream
 $ git checkout fixes
-$ git ffwd fixes-test
+$ git merge --ff-only fixes-test
 ```
 
 ## merge and merge-test branches
