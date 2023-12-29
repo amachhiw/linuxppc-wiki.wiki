@@ -4,6 +4,8 @@ See the [Pull Request How-to](https://github.com/linuxppc/wiki/wiki/Pull-Request
 
 See [Applying Patches](https://github.com/linuxppc/wiki/wiki/Applying-Patches).
 
+See [Release Process](https://github.com/linuxppc/wiki/wiki/Release-Process).
+
 # General maintainer tasks
 
 In no particular order:
