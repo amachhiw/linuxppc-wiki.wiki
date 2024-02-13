@@ -75,6 +75,8 @@ No qemu support.
 
 ### 85xx (64-bit)
 
+Bug reported by [David Engraf](https://lore.kernel.org/linuxppc-dev/20240207092758.1058893-1-david.engraf@sysgo.com/) (2024).
+
 In use by Christian Zigotzky on [A-EON AmigaOne X5000](https://lore.kernel.org/all/fc43f9eb-a60f-5c4a-a694-83029234a9c4@xenosoft.de) (based on NXP P5020 or P5040)(2023).
 
 PowerPC Laptop folks are [still interested](https://marc.info/?l=qemu-ppc&m=167010779223370) (2023).
