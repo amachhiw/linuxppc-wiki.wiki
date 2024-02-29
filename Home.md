@@ -12,6 +12,6 @@ We track the status of patches using patchwork at the [ozlabs.org patchwork](htt
 
 We have a [[Glossary]] of confusing terminology that may be helpful.
 
-* [[How to build the kernel for powerpc|Building-powerpc-kernels]]
+* [[How to build the kernel & selftests for powerpc|Building-powerpc-kernels]]
 * [[How to boot a powerpc kernel using QEMU|Booting-with-Qemu]]
 * [[How to test the kernel for powerpc using GitHub Actions|Testing-with-GitHub-Actions]]
