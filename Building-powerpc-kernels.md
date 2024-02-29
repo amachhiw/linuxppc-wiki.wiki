@@ -10,12 +10,17 @@ Some distros ship a cross toolchain, otherwise you can use a tarball.
 
 You can use the toolchains helpfully provided by [bootlin](https://toolchains.bootlin.com/).
 
-    wget https://toolchains.bootlin.com/downloads/releases/toolchains/powerpc64-power8/tarballs/powerpc64-power8--glibc--stable-2022.08-1.tar.bz2
-    tar -xf powerpc64-power8--glibc--stable-2022.08-1.tar.bz2
+Download the tarball:
+
+    wget https://toolchains.bootlin.com/downloads/releases/toolchains/powerpc64le-power8/tarballs/powerpc64le-power8--glibc--stable-2023.11-1.tar.bz2
+
+Unpack it:
+
+    tar -xf powerpc64le-power8--glibc--stable-2023.11-1.tar.bz2
 
 Then set `CROSS_COMPILE`:
 
-    export CROSS_COMPILE=/tmp/powerpc64-power8--glibc--stable-2022.08-1/bin/powerpc64-linux-
+    export CROSS_COMPILE=$PWD/powerpc64le-power8--glibc--stable-2023.11-1/bin/powerpc64le-linux-
 
 ### Ubuntu
 
@@ -77,3 +82,21 @@ You can build other configurations & platforms with other defconfigs:
     make mpc885_ads_defconfig       # PPC_8xx
     make ppc40x_defconfig           # PPC_40x
     make ppc44x_defconfig           # PPC_44x
+
+## Building selftests
+
+It's possible to cross-build the kernel selftests with the Bootlin or Ubuntu toolchains.
+
+:rotating_light: This does not work with the Fedora toolchain (it doesn't have a cross libc)
+
+Once again set the architecture:
+
+    export ARCH=powerpc
+
+And `CROSS_COMPILE` as above.
+
+Then you can build the selftests with:
+
+    make defconfig
+    make headers
+    make -C tools/testing/selftests/powerpc
