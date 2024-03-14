@@ -57,6 +57,8 @@ Output will be *something* like:
 /proc/device-tree/ibm,opal/fw-features/tm-suspend-mode/enabled
 ```
 
+The system needs a hostboot containing at least commit [`fcf7d0e3f5 ("Large update for security")`](https://github.com/open-power/hostboot/commit/fcf7d0e3f5fe8013b8f88a70a4f69cb5c0efc38b).
+
 ## pseries
 
 On pseries (KVM guest or PowerVM LPAR), you can't directly observe the values passed by firmware, as they are communicated via an hcall. However you can dump the set of flags the kernel has established based on the result of the hcall.
