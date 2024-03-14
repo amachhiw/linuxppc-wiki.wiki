@@ -4,7 +4,7 @@
  Spectre v2    | Power8 / Power9 | Indirect branch cache disabled          | No              | 
  Spectre v2    | Power8 / Power9 | bcctrl serialisation<sup>2</sup>        | No              |
  Spectre v2    | Power9N DD2.3   | Count cache flush                       | Yes             |
- Meltdown      | Power8 / Power9 | RFI Flush                               | Yes             |
+ Meltdown      | Power8 / Power9 | RFI Flush, L1D private per thread       | Yes             |
  Spectre v4    | Power8 / Power9 | Store-to-load flush barrier<sup>3</sup> | Yes             |
  CVE-2020-4788 | Power9          | Flush after user access                 | Yes             |
 
