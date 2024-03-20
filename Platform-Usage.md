@@ -167,7 +167,7 @@ Wii-U support [in development](https://patchwork.ozlabs.org/project/linuxppc-dev
 
 Active work being done by Pali Rohár for P2020 (2023).
 
-Support for [new boards added to OpenWRT](https://github.com/openwrt/openwrt/commit/765f66810a3324cc35fa6471ee8eeee335ba8c2b) with v5.15 (2023).
+Support for [new boards added to OpenWRT](https://github.com/openwrt/openwrt/commit/765f66810a3324cc35fa6471ee8eeee335ba8c2b) with v5.15 (2023), [latest state](https://github.com/openwrt/openwrt/tree/main/target/linux/mpc85xx).
 
 Some development boards [proposed for removal](https://lore.kernel.org/linuxppc-dev/20230221194637.28436-1-paul.gortmaker@windriver.com/) (2023).
 
