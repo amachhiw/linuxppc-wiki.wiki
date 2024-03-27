@@ -136,7 +136,7 @@ graph LR
     A[Full table covering 64T]
     B[pgd covering 128GB]
     C[pud covering 256M]
-    D[hugepud covering 256M]
+    D[hugepd covering 256M]
     E[pmd covering  2M]
     F[pte covering 4K]
     G[hugepte covering 4M]
