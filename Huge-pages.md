@@ -154,11 +154,36 @@ D --> G
 ```mermaid
 graph LR
     A[Full table covering 4G]
-    B[pgd covering 4M]
+    B[pgd entry covering 2M]
     C[pte covering 4K]
-    D[hugepte covering 4M]   
+    D[pgd entry covering 2M]
+    E[pgd entry covering 2M]
+    F[hugepd with one hugepte covering one 4M hugepage]   
+    G[pgd entry covering 2M]
+    H[pgd entry covering 2M]
+    I[pgd entry covering 2M]
+    J[pgd entry covering 2M]
+    K[pgd entry covering 2M]
+    L[pgd entry covering 2M]
+    M[pgd entry covering 2M]
+    N[pgd entry covering 2M]
+    O[hugepd with one hugepte covering one 16M hugepage]   
+    P[32 consecutive pgd entries each covering 2M]
+    Q[hugepd with one hugepte covering one 64M hugepage]   
+    R[128 consecutive pgd entries each covering 2M]
+    S[hugepd with one hugepte covering one 256M hugepage]   
+    T[512 consecutive pgd entries each covering 2M]
+    U[hugepd with one hugepte covering one 1G hugepage]   
 
-A --> B --> C & D
+A --> B --> C
+A --> D & E --> F
+A --> G & H & I & J & K & L & M & N --> O
+A --> P --> Q
+P --> Q
+A --> R --> S
+R --> S
+A --> T --> U
+T --> U
 ```
 ## 8xx
 ```
