@@ -84,6 +84,8 @@ PowerPC Laptop folks are [still interested](https://marc.info/?l=qemu-ppc&m=1670
 
 Supported in [OpenWRT](https://github.com/openwrt/openwrt/tree/master/target/linux/qoriq) with v5.15 (2023).
 
+Chris Packham has a [T2081RDB](https://lore.kernel.org/all/2ea08951-3613-4ed5-a2b2-dd4887105ac3@alliedtelesis.co.nz) (e6500?) that boots.
+
 Testable in qemu with `qemu-system-ppc64 -M ppce500 -cpu e6500`.
 
 # 32-bit
