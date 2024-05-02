@@ -133,7 +133,18 @@ firmare settings at IPL time.
 
 On FSP systems these are available via the ASMI menus, under `System Configuration -> Speculative Execution Control`. Note that when the system is set to `Speculative execution fully enabled` firmware tells the kernel that the vulnerabilities are not present, so reporting such as the `sysfs` files and `lscpu` will show `Not affected`, which is misleading.
 
-On BMC systems they may be controllable via the BMC, [details here](https://wiki.raptorcs.com/wiki/Configuring_Spectre_Protection_Level).
+On BMC systems they may be controllable via the BMC.
+
+Create the file `/var/lib/obmc/cfam_overrides` on the BMC, with the following contents:
+```
+# Control speculative execution mode
+0 0x283a 0x00000000  # 0 = kernel & user protection (safest), 1 (kernel only), 2 (no protection)
+0 0x283F 0x20000000  # Indicate override register is valid
+```
+
+Power off/on the host system for the changes to take effect.
+
+[More details here](https://wiki.raptorcs.com/wiki/Configuring_Spectre_Protection_Level).
 
 # Power 9 firmware feature flags
 
