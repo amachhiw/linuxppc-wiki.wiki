@@ -96,6 +96,8 @@ Testable in qemu with `qemu-system-ppc64 -M ppce500 -cpu e6500`.
 
 Bugs semi-regularly reported by Erhard F. on his PowerMac G4 (2023).
 
+Mac-mini breakage reported by [Kolbjørn Barmen](https://lore.kernel.org/linuxppc-dev/62d248bb-e97a-25d2-bcf2-9160c518cae5@kolla.no/) and [Jonáš Vidra](https://lore.kernel.org/linuxppc-dev/3b6441b8-06e6-45da-9e55-f92f2c86933e@ufal.mff.cuni.cz/) (2024).
+
 Testable in qemu with `qemu-system-ppc -M mac99`.
 
 ### 512x
