@@ -67,6 +67,8 @@ The Terra Soft product page has been 404 since ~2011.
 
 Even amongst PPC enthusiasists these machines were rare [see comments](https://www.talospace.com/2019/01/ibms-power9-retrospective-is-little-one.html).
 
+Also used in IBM JS20/JS21 blades.
+
 Less than 2K SLOC in total, and removing the platform wouldn't free up much other code.
 
 No qemu support.
