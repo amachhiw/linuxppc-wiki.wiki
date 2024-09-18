@@ -1,6 +1,8 @@
 Distros with powerpc support
 ---
 
+See also the [page on the Raptor wiki](https://wiki.raptorcs.com/wiki/Operating_System_Compatibility_List).
+
 | Name            | Arch    | CPUs        | KVM?               | Version                                                               | EOL             | Link |
 | ---             | ---     | ----        | ---                | ---                                                                   | ---             | ---  |
 | Ubuntu 16.04    | ppc64le | P8, P9      | :heavy_check_mark: | [v4.4.0](https://kernel.ubuntu.com/git/ubuntu/ubuntu-xenial.git/)     | April 2021/2026 | [More info](https://wiki.ubuntu.com/Releases) |
