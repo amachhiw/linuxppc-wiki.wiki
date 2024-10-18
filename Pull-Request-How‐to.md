@@ -1,10 +1,13 @@
 The example here is for a fixes pull request. The process is essentially the same for a next pull request, except that the tag contents will be much longer, and there are more likely to be merge conflicts etc. I will update this in future with more guidance on doing next pull requests.
 
 Prerequisites:
- - Need GPG keys accessible for tag signing.
- - Need maintainer scripts.
 
-Clone/update maintainer scripts with:
+Need GPG keys accessible for tag signing:
+```
+$ gpg --list-secret-keys
+```
+
+Clone/update maintainer scripts:
 
 ```
 $ cd ~/src
