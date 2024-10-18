@@ -78,7 +78,7 @@ $ git fetch korg --tags
 
 Check latest powerpc tag:
 ```
-$ git tag -l "powerpc-[0-9]*" | tail -1
+$ git tag --sort=v:refname -l "powerpc-[0-9]*" | tail -1
 ```
 
 Compare it to the last pull request sent to Linus:
