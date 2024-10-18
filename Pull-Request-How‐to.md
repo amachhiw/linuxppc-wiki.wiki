@@ -92,7 +92,7 @@ If they match then you're good to go. If not then you need to refetch.
 Do a dry run of the tag script to generate the initial description:
 
 ```
-$ ~src/misc-scripts/linux/create-tag
+$ ~/src/misc-scripts/linux/create-tag
 Latest tag is powerpc-6.7-3
 Base version is 6.7, tag number 3
 Base tag not found, still on v6.7 release
