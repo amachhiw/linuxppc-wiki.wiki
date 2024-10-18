@@ -92,6 +92,8 @@ If they match then you're good to go. If not then you need to refetch.
 Do a dry run of the tag script to generate the initial description:
 
 ```
+$ git checkout master
+$ git pull --ff-only
 $ git checkout fixes
 $ ~/src/misc-scripts/linux/create-tag
 Latest tag is powerpc-6.7-3
