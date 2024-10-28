@@ -12,15 +12,15 @@ You can use the toolchains helpfully provided by [bootlin](https://toolchains.bo
 
 Download the tarball:
 
-    wget https://toolchains.bootlin.com/downloads/releases/toolchains/powerpc64le-power8/tarballs/powerpc64le-power8--glibc--stable-2023.11-1.tar.bz2
+    wget https://toolchains.bootlin.com/downloads/releases/toolchains/powerpc64le-power8/tarballs/powerpc64le-power8--glibc--stable-2024.05-1.tar.xz
 
 Unpack it:
 
-    tar -xf powerpc64le-power8--glibc--stable-2023.11-1.tar.bz2
+    tar -xf powerpc64le-power8--glibc--stable-2024.05-1.tar.xz
 
 Then set `CROSS_COMPILE`:
 
-    export CROSS_COMPILE=$PWD/powerpc64le-power8--glibc--stable-2023.11-1/bin/powerpc64le-linux-
+    export CROSS_COMPILE=$PWD/powerpc64le-power8--glibc--stable-2024.05-1/bin/powerpc64le-linux-
 
 ### Ubuntu
 
