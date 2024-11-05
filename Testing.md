@@ -22,7 +22,7 @@ For now the level of testing is unspecified, in some cases it's just boot testin
 | Book3S 64 | powernv  | P8     | Little | Tuleta       | mpe     | Regularly |
 | Book3S 64 | powernv  | P9     | Little | Witherspoon  | mpe     | Regularly |
 | Book3S 64 | pseries  | P6     | Big    | LPAR         | mpe     | Regularly |
-| Book3S 64 | pseries  | P7     | Big    | LPAR         | mpe     | Regularly |
+| Book3S 64 | pseries  | P7     | Big    | LPAR         | mpe     | ~Regularly~ Broken |
 | Book3S 64 | cell     | CBE    | Big    | QS22         | mpe     | ~Regularly~ Broken |
 | Book3S 64 | powermac | G5     | Big    | G5 Quad      | mpe     | Weekly    |
 | Book3S 64 | powermac | G5     | Big    | qemu mac99   | mpe, GH | Daily     |
