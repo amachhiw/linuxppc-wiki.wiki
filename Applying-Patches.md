@@ -131,6 +131,10 @@ trigger github actions to build, results can be seen [here](https://github.com/l
 Note that the `merge` branch is used as the basis for the snowpatch checks that
 are run via patchwork.
 
+It's OK to selectively push `fixes-test` and/or `next-test` to github or kernel.org for testing.
+But every few days it's good to sync up all the locations so that everything is the same in all trees.
+The `check-remotes` script from the `misc-scripts` repo can be used to see which branches differ across remotes.
+
 ## Branches
 
 Where should patches be applied?
