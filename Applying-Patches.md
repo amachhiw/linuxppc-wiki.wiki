@@ -85,6 +85,11 @@ $
 
 The exact same patch would be applied by running `pwa 1877811`.
 
+> [!NOTE]
+> The `pwa` script automatically adds your Signed-off-by when applying patches.
+>
+> :rotating_light: If you use `git am` manually you will need to add your SoB manually or by using `git am -s`.
+
 ## Checks
 
 Patches should have been checked by eye before being applied, but some checks
