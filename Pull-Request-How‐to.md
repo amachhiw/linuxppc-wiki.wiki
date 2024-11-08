@@ -255,7 +255,7 @@ sent as plain text, that should allow the GPG signature to be validated.
 You can verify the text with:
 
 ```
-$ cat pullrequest.text | gpg --verify
+$ cat pullrequest.txt | gpg --verify
 ```
 
 :star2: You could also important the plain pull request and send it with PGP/mime
