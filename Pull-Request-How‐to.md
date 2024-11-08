@@ -163,7 +163,7 @@ You'll be prompted for your GPG key to sign the tag.
 The new tag should now be the latest:
 
 ```
-$ git tag -l "powerpc-[0-9]*" | tail -1
+$ git tag --sort=v:refname -l "powerpc-[0-9]*" | tail -1
 ```
 
 And you should see it with:
