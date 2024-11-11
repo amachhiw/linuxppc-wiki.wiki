@@ -151,6 +151,8 @@ Last kernel activity `97493e2e9eed ("powerpc/86xx: Add support for Emerson/Artes
 
 Last kernel activity `54b318aa5211 ("powerpc/amigaone: Add platform support for AmigaOne")` (2009).
 
+Tiny (~100 SLOC), and seemingly no quirks required outside of the platform.
+
 ### chrp
 
 [Pegasos / Pegasos II machines](https://en.wikipedia.org/wiki/Pegasos).
