@@ -195,19 +195,6 @@ Still in use in by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6
 
 Was used by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/).
 
-## 40x
-
-Proposed for removal in
-[March 2020](https://lore.kernel.org/linuxppc-dev/40899eb1b8f10da3706acd06c3d46d2418c8886e.1585635837.git.christophe.leroy@c-s.fr/) and
-[December 2020](https://lore.kernel.org/linuxppc-dev/8f378fb93b8b180501443056a4d791b8d8335339.1607519069.git.christophe.leroy@csgroup.eu/),
-no replies from any users.
-
-There was a
-[long thread](https://lore.kernel.org/qemu-devel/20210927044808.73391-1-david@gibson.dropbear.id.au/)
-on the qemu list, which also didn't surface any actual users (2021).
-
-OpenWRT [dropped support in 2019](https://github.com/openwrt/openwrt/commit/406a3826dcbb48b5ea42f2d9e96ff92721a6440a).
-
 ## 44x
 
 PPC47x used in some IBM FSPs (2023).
