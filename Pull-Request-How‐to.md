@@ -54,6 +54,7 @@ $ git reset --hard
 
 :collision: If there are conflicts then the steps are:
  - Check if linux-next detected the conflict already, and if there was any resolution.
+    - Use [this lore query](https://lore.kernel.org/all/?q=s%3Alinux-next+AND+%22powerpc+tree%22) to check for conflicts reported in linux-next.
  - Make note of each conflict so you can describe it in the pull request.
  - If a conflict is non-trivial, work out the resolution and make note of it for the pull request.
 
@@ -243,6 +244,8 @@ Edit the pullrequest in another window.
 Make sure to either remove or edit the "Notable out of area changes" section.
 If it's worth keeping, place it below the "Please pull" line.
 See [an example](https://lore.kernel.org/all/87edvhntv0.fsf@mpe.ellerman.id.au/).
+
+:collision: Remember to describe any conflicts and resolutions.
 
 Once the text is OK, save the file and hit enter in the other window to continue
 the script.
