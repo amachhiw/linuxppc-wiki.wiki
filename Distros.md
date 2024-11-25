@@ -35,7 +35,7 @@ Community Support
 | ---              | ---     | ---                | ---                                                                  | ---             | ---  |
 | Debian stable    | ppc64le | :heavy_check_mark: | [v6.1.y](https://packages.debian.org/stable/linux-image-powerpc64le) |                 | |
 | Debian unstable  | ppc64le | :heavy_check_mark: | [v6.5.y](https://packages.debian.org/sid/linux-image-powerpc64le)    |                 | |
-| Fedora 39        | ppc64le | :heavy_check_mark: | [v6.6.y](https://src.fedoraproject.org/rpms/kernel/commits/f39)      | Dec 2024        | [More info](https://docs.fedoraproject.org/en-US/releases/eol) |
+| Fedora 41        | ppc64le | :heavy_check_mark: | [v6.11.y](https://src.fedoraproject.org/rpms/kernel/commits/f41)      | Nov 2025        | [More info](https://fedorapeople.org/groups/schedule/f-41/f-41-key-tasks.html) |
 | Chimera | ppc64/ppc64le    | :heavy_check_mark: | [v6.6.y](https://github.com/chimera-linux/cports/blob/master/main/linux-stable/files/config-ppc64le.generic) | | [Home page](https://chimera-linux.org/) |
 | :skull: Void PPC | ppc32s  | :no_entry_sign:    |                                                                      | Project shut down | |
 | :skull: Void PPC | ppc64   | :heavy_check_mark: |                                                                      | Project shut down | |
