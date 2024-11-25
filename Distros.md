@@ -25,6 +25,8 @@ See also the [page on the Raptor wiki](https://wiki.raptorcs.com/wiki/Operating_
 | SLE 15 SP4      | ppc64le | P8, P9, P10 | :no_entry_sign:    | [v5.14.21](https://github.com/openSUSE/kernel/commits/SLE15-SP4)      |                 | [More info](https://www.suse.com/support/kb/doc/?id=000019587) |
 | SLE 15 SP5      | ppc64le | P8, P9, P10 | :no_entry_sign:    | [v5.14.21](https://github.com/openSUSE/kernel/commits/SLE15-SP5)      |                 | [More info](https://www.suse.com/support/kb/doc/?id=000019587) |
 | SLE 15 SP6      | ppc64le | P8, P9, P10 | :no_entry_sign:    | [v6.4.0](https://github.com/openSUSE/kernel/commits/SLE15-SP6)        |                 | [More info](https://www.suse.com/support/kb/doc/?id=000019587) |
+| SLE 15 SP7      | ppc64le | P8, P9, P10 | :no_entry_sign:    | [v6.4.0](https://github.com/openSUSE/kernel/commits/SLE15-SP7)        |                 | [More info](https://www.suse.com/betaprogram/sle-beta/) |
+
 
 Community Support
 ---
