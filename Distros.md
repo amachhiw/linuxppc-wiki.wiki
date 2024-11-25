@@ -9,7 +9,6 @@ See also the [page on the Raptor wiki](https://wiki.raptorcs.com/wiki/Operating_
 | Ubuntu 16.04    | ppc64   | P8, P9      | :heavy_check_mark: | [v4.4.0](https://kernel.ubuntu.com/git/ubuntu/ubuntu-xenial.git/)     | April 2021/2028 | [More info](https://wiki.ubuntu.com/Releases) |
 | Ubuntu 18.04    | ppc64le | P8, P9      | :heavy_check_mark: | [v4.15.0](https://kernel.ubuntu.com/git/ubuntu/ubuntu-bionic.git/)    | April 2023/2030 | [More info](https://wiki.ubuntu.com/Releases) |
 | Ubuntu 20.04    | ppc64le | **P8**, P9      | :heavy_check_mark: | [v5.4](https://kernel.ubuntu.com/git/ubuntu/ubuntu-focal.git/)        | April 2025/2032 | [More info](https://wiki.ubuntu.com/Releases) |
-| Ubuntu 21.10    | ppc64le | **P8**, P9      | :heavy_check_mark: | [v5.13](https://kernel.ubuntu.com/git/ubuntu/ubuntu-impish.git/)      | :skull: July 2022 | [More info](https://wiki.ubuntu.com/Releases) |
 | Ubuntu 22.04    | ppc64le | P9, P10     | :heavy_check_mark: | [v5.15](https://kernel.ubuntu.com/git/ubuntu/ubuntu-jammy.git/)       | June 2027/April 2034 | [More info](https://wiki.ubuntu.com/Releases) |
 | RHEL 7          | ppc64le | P8, P9      | :heavy_check_mark: | v3.10.0+                                                              |                 | [More info](https://access.redhat.com/articles/3078#RHEL7) |
 | RHEL 8          | ppc64le | P8, P9, P10 | :heavy_check_mark: | v4.18.0+                                                              |                 | [More info](https://access.redhat.com/articles/3078#RHEL8) |
