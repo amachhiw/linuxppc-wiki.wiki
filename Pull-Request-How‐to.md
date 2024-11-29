@@ -207,14 +207,6 @@ Check the web page to confirm the tag is visible. This can take ~5 minutes.
 
 https://git.kernel.org/pub/scm/linux/kernel/git/powerpc/linux.git/tag/?h=powerpc-6.x-y
 
-
-Invalidate 2FA:
-
-```
-$ ssh git@gitolite.kernel.org 2fa inval myip
-```
-
-
 ## Generating the pull request
 
 Run the `pullrequest` script. It uses the highest numbered tag to generate the
