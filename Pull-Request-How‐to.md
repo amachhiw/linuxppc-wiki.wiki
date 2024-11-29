@@ -186,12 +186,6 @@ Check you can connect to kernel.org with:
 $ git ls-remote korg master
 ```
 
-Validate your second factor (optional):
-
-```
-$ ssh git@gitolite.kernel.org 2fa val <token>
-```
-
 Push the tag, you may be prompted for your GPG key again:
 
 ```
