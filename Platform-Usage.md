@@ -36,7 +36,7 @@ No qemu support.
 
 Shares the base Cell CPU enablement and `spufs` code with PS3.
 
-OzLabs still has one hooked up for automated boot testing, which helps ensure that PS3 doesn't regress.
+~OzLabs still has one hooked up for automated boot testing, which helps ensure that PS3 doesn't regress.~
 
 Latest hardware (QS22) released in 2008 and withdrawn from marketing in 2012.
 
