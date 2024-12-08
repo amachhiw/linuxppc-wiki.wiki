@@ -57,22 +57,6 @@ Less than 3K SLOC in total, and removing the platform wouldn't free up much othe
 
 No qemu support.
 
-### Maple
-
-Used by the "Bimini" machine, aka. ["YDL Powerstation"](https://lwn.net/Articles/285538/),
-hardware was [similar to a Quad G5](https://web.archive.org/web/20081108004452/http://www.terrasoftsolutions.com/products/powerstation/breakdown.shtml),
-but different firmware.
-
-The Terra Soft product page has been 404 since ~2011.
-
-Even amongst PPC enthusiasists these machines were rare [see comments](https://www.talospace.com/2019/01/ibms-power9-retrospective-is-little-one.html).
-
-Also used in IBM JS20/JS21 blades.
-
-Less than 2K SLOC in total, and removing the platform wouldn't free up much other code.
-
-No qemu support.
-
 ## Book3E
 
 ### 85xx (64-bit)
