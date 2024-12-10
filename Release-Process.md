@@ -54,6 +54,10 @@ branches to throw those commits away.
 
 In the usual case (no rebasing) all three branches will now point at `v6.7-rc2`.
 
+Confirm with `git branch -v`.
+
+Repeat the same steps for `fixes`, `fixes-test` and `fixes-base`.
+
 ## Branch Roles
 
 The three branches each have a separate role.
