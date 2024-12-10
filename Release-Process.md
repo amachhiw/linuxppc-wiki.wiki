@@ -35,8 +35,7 @@ Fast forward all of those branches to the `rc2` tag:
 
 ```
 $ cd ~/src/linux
-$ git fetch origin
-$ git fetch korg
+$ git fetch --all
 $ git checkout next-base
 $ git ffwd v6.7-rc2
 $ git checkout next-test
