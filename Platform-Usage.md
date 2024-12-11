@@ -40,6 +40,10 @@ Shares the base Cell CPU enablement and `spufs` code with PS3.
 
 Latest hardware (QS22) released in 2008 and withdrawn from marketing in 2012.
 
+Orphaned in [mid 2024](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=db9a63913fc7aa6ea419c9a787bfa18937515037).
+
+Proposed [for removal](https://patchwork.ozlabs.org/project/linuxppc-dev/list/?series=432781&state=%2A).
+
 No qemu support.
 
 ### pasemi
@@ -83,6 +87,8 @@ Testable in qemu with `qemu-system-ppc64 -M ppce500 -cpu e6500`.
 Bugs semi-regularly reported by Erhard F. on his PowerMac G4 (2023).
 
 G4 Mac-mini (PowerMac10,1) breakage reported by [Kolbjørn Barmen](https://lore.kernel.org/linuxppc-dev/62d248bb-e97a-25d2-bcf2-9160c518cae5@kolla.no/) and G4 (PowerMac3,6) [Jonáš Vidra](https://lore.kernel.org/linuxppc-dev/3b6441b8-06e6-45da-9e55-f92f2c86933e@ufal.mff.cuni.cz/) (2024).
+
+Regression [reported](https://lore.kernel.org/linuxppc-dev/87bjxkzoz0.fsf@igel.home/T/#m983e187caa711e5e633ba04d6de3a2639356936a) by Andreas Schwab (2024).
 
 Testable in qemu with `qemu-system-ppc -M mac99`.
 
