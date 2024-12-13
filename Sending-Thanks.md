@@ -44,7 +44,7 @@ To use it with `git send-email` you can use a script like:
 ```
 #!/bin/bash
  
-git send-email --confirm-never --to-cmd=true <other options> $@
+git send-email --suppress-cc=self --confirm-never --to-cmd=true <other options> $@
 ```
 
 ## Recovering thanks files
