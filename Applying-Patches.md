@@ -161,7 +161,7 @@ into `fixes` with:
 ```
 $ cd ~/src/linux-upstream
 $ git checkout fixes
-$ git merge --ff-only fixes-test
+$ git ffwd fixes-test
 ```
 
 ## merge and merge-test branches
