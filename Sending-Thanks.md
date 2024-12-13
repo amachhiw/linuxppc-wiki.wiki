@@ -47,6 +47,14 @@ To use it with `git send-email` you can use a script like:
 git send-email --suppress-cc=self --confirm-never --to-cmd=true <other options> $@
 ```
 
+Once the thanks messages have been successfully sent, you can clean up the `b4` state by doing:
+
+```
+$ rm *.thanks
+$ b4 ty -a
+$ rm *.thanks
+```
+
 ## Recovering thanks files
 
 Normally when you generate thanks for a message `b4` archives that patch and won't generate thanks for it again.
