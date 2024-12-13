@@ -37,6 +37,16 @@ $ b4 ty --dry-run -a --since=1.month
 
 You can then check that all the thanks messages look good before sending.
 
+You can use the `send-thanks` scripts from mpe's `misc-scripts` repo to send multiple thanks at once.
+
+To use it with `git send-email` you can use a script like:
+
+```
+#!/bin/bash
+ 
+git send-email --confirm-never --to-cmd=true <other options> $@
+```
+
 ## Recovering thanks files
 
 Normally when you generate thanks for a message `b4` archives that patch and won't generate thanks for it again.
