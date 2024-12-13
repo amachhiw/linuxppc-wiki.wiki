@@ -3,7 +3,7 @@ When patches are applied with `b4`, which they are if following the other instru
 You can see what patches `b4` is tracking with `b4 ty -l`.
 
 ```
-$ b4 ty -l                                                                                                                                                  
+$ b4 ty -l
 Currently tracking:
   1: [PATCH -next] powerpc/machdep: Remove duplicated include in svm.c
        From: Yang Li <yang.lee@linux.alibaba.com>
