@@ -38,7 +38,7 @@ To get a message back:
 $ cd ~/.local/share/b4
 $ ls
 # find the message file
-# eg. v3_20240628_mpe_powerpc_40x_remove_40x_platforms.am.sent
+# eg. v3_example_message.am.sent
 # rename it to remove ".sent"
-$ mv v3_20240628_mpe_powerpc_40x_remove_40x_platforms.am.sent v3_20240628_mpe_powerpc_40x_remove_40x_platforms.am
+$ mv v3_example_message.am.sent v3_example_message.am
 ```
