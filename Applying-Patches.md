@@ -108,6 +108,12 @@ example for fixes:
 $ ./scripts/checkpatch.pl -g fixes..
 ```
 
+Or to check all patches between next-base and next:
+
+```
+$ ./scripts/checkpatch.pl -g next-base..next
+```
+
 Note that checkpatch warns about lots of things that are silly or debatable, so
 you have to use judgement to decide whether to ignore it or not.
 
