@@ -20,3 +20,25 @@ Currently tracking:
 ```
 
 If you have applied some patches and then reverted them, it is good to clean those out with `b4 ty -d <number>`.
+
+To generate thanks for all commits in next:
+
+```
+$ git checkout next
+$ b4 ty --dry-run -a
+```
+
+## Recovering thanks files
+
+Normally when you generate thanks for a message `b4` archives that patch and won't generate thanks for it again.
+
+To get a message back:
+
+```
+$ cd ~/.local/share/b4
+$ ls
+# find the message file
+# eg. v3_20240628_mpe_powerpc_40x_remove_40x_platforms.am.sent
+# rename it to remove ".sent"
+$ mv v3_20240628_mpe_powerpc_40x_remove_40x_platforms.am.sent v3_20240628_mpe_powerpc_40x_remove_40x_platforms.am
+```
