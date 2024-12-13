@@ -28,6 +28,15 @@ $ git checkout next
 $ b4 ty --dry-run -a
 ```
 
+Or for all commits in the last 1 month:
+
+```
+$ git checkout next
+$ b4 ty --dry-run -a --since=1.month
+```
+
+You can then check that all the thanks messages look good before sending.
+
 ## Recovering thanks files
 
 Normally when you generate thanks for a message `b4` archives that patch and won't generate thanks for it again.
