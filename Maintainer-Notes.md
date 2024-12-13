@@ -36,14 +36,10 @@ patchwork bot, mpe has a TODO to set that up.
 There is [a script](https://github.com/mpe/misc-scripts/blob/master/patchwork/pw-state)
 which can help setting patch state from the command line.
 
-It can read message ids on stdin and set their patchwork state. For example to set messages as "Handled Elsewhere":
+It can process a range of git commits which have `Link:` tags recording the
+original message-id, and set the state for the corresponding patch.
 
-```
-$ notmuch search --output=messages tag:pw.other and not tag:pw.done | pw-state handled-elsewhere -m
-```
-
-It can also process a range of git commits which have `Link:` tags recording the
-original message-id, and set the state for the corresponding patch:
+To mark all commits in `next` as accepted:
 
 ```
 $ pw-state accepted next-base..next
@@ -52,6 +48,18 @@ Commits to modify:
 Continue y/n? y
 OK set state to Accepted for powerpc/fsl: Fix fsl,tmu-calibration to match the schema (20231212184515.82886-2-david@ixit.cz)
 $
+```
+
+To mark all commits in `next-test` but not `next` as under review:
+
+```
+$ pw-state under-review next..next-test
+```
+
+It can also read message ids on stdin and set their patchwork state. For example to set messages as "Handled Elsewhere":
+
+```
+$ notmuch search --output=messages tag:pw.other and not tag:pw.done | pw-state handled-elsewhere -m
 ```
 
 # Repositories
