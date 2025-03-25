@@ -50,7 +50,7 @@ For now the level of testing is unspecified, in some cases it's just boot testin
 
 
 
-GH: Github actions as run by snowpatch and in linuxppc/linux-ci.
+GH: Github actions ~as run by snowpatch~ and in linuxppc/linux-ci.
 
 (+) Boot + tests. Test coverage based on [avocado-misc-tests](https://github.com/sacsant/avocado-misc-tests/tree/ci)
  - [P8 LPAR bucket](https://github.com/sacsant/tests/blob/master/config/tests/host/korg_P8_lpar.cfg)
