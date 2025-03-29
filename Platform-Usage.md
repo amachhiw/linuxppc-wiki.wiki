@@ -42,9 +42,10 @@ Latest hardware (QS22) released in 2008 and withdrawn from marketing in 2012.
 
 Orphaned in [mid 2024](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=db9a63913fc7aa6ea419c9a787bfa18937515037).
 
-Proposed [for removal](https://patchwork.ozlabs.org/project/linuxppc-dev/list/?series=432781&state=%2A).
-
 No qemu support.
+
+[Bulk of the code removed in 2025](https://web.git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/arch/powerpc?id=7b667acd69e316c2ed1b47e5dcd9d093be4a843f). Only remaining pieces are for spufs support for PS3.
+
 
 ### pasemi
 
