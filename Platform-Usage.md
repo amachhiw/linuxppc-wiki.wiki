@@ -156,6 +156,10 @@ Boot failure on Pegaos II [reported with no details](https://lore.kernel.org/all
 
 Boot failure on qemu pegasos2 model [reported](https://lore.kernel.org/all/20210716221159.3587039-1-linux@roeck-us.net/) in 2021.
 
+Proposed for [removal in 2024](https://lore.kernel.org/linuxppc-dev/20241114131114.602234-1-mpe@ellerman.id.au/).
+ * Adrian [spoke up](https://lore.kernel.org/linuxppc-dev/20241121083846.3648473-1-glaubitz@physik.fu-berlin.de/) asking for it to be retained.
+ * Alan Dunsmuir asked for the support to be retained (private mail).
+
 ### embedded6xx
 
 Boot regression on Wii [reported](https://lore.kernel.org/all/YIWNZI4YhFuRZwHg@latitude/) by Jonathan Neuschäfer (2021).
