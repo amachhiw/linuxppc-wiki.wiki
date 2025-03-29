@@ -87,7 +87,7 @@ Testable in qemu with `qemu-system-ppc64 -M ppce500 -cpu e6500`.
 
 ### powermac
 
-Bugs semi-regularly reported by Erhard F. on his PowerMac G4 (2023).
+Bugs semi-regularly reported by Erhard F. on his PowerMac G4 (eg. [2025](https://lore.kernel.org/all/20250112135832.57c92322@yea/)).
 
 G4 Mac-mini (PowerMac10,1) breakage reported by [Kolbjørn Barmen](https://lore.kernel.org/linuxppc-dev/62d248bb-e97a-25d2-bcf2-9160c518cae5@kolla.no/) and G4 (PowerMac3,6) [Jonáš Vidra](https://lore.kernel.org/linuxppc-dev/3b6441b8-06e6-45da-9e55-f92f2c86933e@ufal.mff.cuni.cz/) (2024).
 
