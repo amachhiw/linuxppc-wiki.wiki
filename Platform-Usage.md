@@ -30,6 +30,8 @@ Maintained by Geoff Levand.
 
 Still some active users, "more users now than a few years ago" [according to Geoff](https://lore.kernel.org/linuxppc-dev/a449698b-93f5-0742-77fe-5699544eab5c@infradead.org/) (2023).
 
+Adrian reported "at least one user" [in 2025](https://lore.kernel.org/linuxppc-dev/174313240323.2338593.17266673695538541862.pr-tracker-bot@kernel.org/T/#me52d4786f6e8956d6cbfa6f6ab213adbcaa72416).
+
 No qemu support.
 
 ### Cell
