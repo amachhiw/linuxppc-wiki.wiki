@@ -128,6 +128,8 @@ Last kernel activity `5d1d67e361ea ("powerpc/82xx: add SPI support for mgcoge")`
 
 ### 83xx
 
+Actively maintained by Christophe.
+
 [NXP Documentation](https://www.nxp.com/products/processors-and-microcontrollers/legacy-mpu-mcus/powerquicc-processors:POWERQUICC_HOME#powerquicc-ii-pro-mpc83xx).
 
 Still in use by [Christophe](https://lore.kernel.org/all/a1e955cb-f48d-4630-6c9d-2fb3e2212aff@csgroup.eu/) (2023).
