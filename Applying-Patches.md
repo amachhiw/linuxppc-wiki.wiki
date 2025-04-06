@@ -11,8 +11,8 @@ The following instructions describe the standard setup that I use.
 Clone/update maintainer scripts with:
 
 ```
-$ cd ~/src
-$ git clone https://github.com/mpe/misc-scripts
+cd ~/src ;
+git clone https://github.com/mpe/misc-scripts
 ```
 
 It's preferable to use a standalone repository for applying patches, ie. not a
@@ -27,16 +27,16 @@ though, perhaps once per release.
 The following assumes you have a bare mirror of Linus' tree in `~/src/mirrors/torvalds/linux.git`.
 
 ```
-$ cd ~/src
-$ git clone --reference ~/src/mirrors/torvalds/linux.git https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git linux-upstream
-$ cd linux-upstream
+cd ~/src ;
+git clone --reference ~/src/mirrors/torvalds/linux.git https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git linux-upstream
 ```
 
 The maintainer scripts include a script to setup the repository with standard
 settings. It adds various remotes and sets branches up etc.
 
 ```
-$ ~/src/misc-scripts/maintainer/setup-repo
+cd ~/src/linux-upstream ;
+~/src/misc-scripts/maintainer/setup-repo
 ```
 
 That setups includes some b4 settings, as well as setting up the
@@ -50,9 +50,11 @@ patchwork id (from linuxppc-dev patchwork), or a raw message id. It also adds
 standard `b4` flags.
 
 ```
-$ cd ~/src/linux-upstream
-$ git checkout fixes-test  # or next-test
-$ ~/src/misc-scripts/maintainer/pwa <patch id or message id>
+cd ~/src/linux-upstream ;
+git checkout fixes-test  # or next-test
+```
+```
+~/src/misc-scripts/maintainer/pwa # <patch id or message id>
 ```
 
 For example:
@@ -98,20 +100,20 @@ are best done once the patch is applied.
 Checkpatch can be run on the top commit with eg:
 
 ```
-$ ./scripts/checkpatch.pl -g HEAD
+./scripts/checkpatch.pl -g HEAD
 ```
 
 But usually you want to run it on all commits that aren't upstream. So for
 example for fixes:
 
 ```
-$ ./scripts/checkpatch.pl -g fixes..
+./scripts/checkpatch.pl -g fixes..
 ```
 
 Or to check all patches between next-base and next:
 
 ```
-$ ./scripts/checkpatch.pl -g next-base..next
+./scripts/checkpatch.pl -g next-base..next
 ```
 
 Note that checkpatch warns about lots of things that are silly or debatable, so
@@ -165,9 +167,9 @@ eg. if `fixes-test` is one commit ahead of `fixes`, that commit can be moved
 into `fixes` with:
 
 ```
-$ cd ~/src/linux-upstream
-$ git checkout fixes
-$ git ffwd fixes-test
+cd ~/src/linux-upstream ;
+git checkout fixes ;
+git ffwd fixes-test
 ```
 
 ## merge and merge-test branches
@@ -187,9 +189,9 @@ and `fixes` into `merge` is often a good idea.
 To update `merge`:
 
 ```
-$ cd ~/src/linux-upstream
-$ git checkout merge
-$ ~/src/misc-scripts/maintainer/auto-merge
+cd ~/src/linux-upstream ;
+git checkout merge ;
+~/src/misc-scripts/maintainer/auto-merge
 ```
 
 It is possible for the automatic merge to fail. In that case the script will
@@ -206,7 +208,7 @@ combination with Linus' tree.
 To update `merge-test`:
 
 ```
-$ cd ~/src/linux-upstream
-$ git checkout merge-test
-$ ~/src/misc-scripts/maintainer/auto-merge
+cd ~/src/linux-upstream ;
+git checkout merge-test ;
+~/src/misc-scripts/maintainer/auto-merge
 ```
