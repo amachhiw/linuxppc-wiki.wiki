@@ -54,7 +54,7 @@ It can be used with both KVM and TCG.
 
 Qemu can also run a powernv machine (simulation of bare metal):
 
-https://qemu.readthedocs.io/en/latest/system/ppc/powernv.html
+https://qemu.readthedocs.io/en/v9.2.0/system/ppc/powernv.html
 
 ## Network
 
