@@ -21,18 +21,11 @@ Currently tracking:
 
 If you have applied some patches and then reverted them, it is good to clean those out with `b4 ty -d <number>`.
 
-To generate thanks for all commits in next:
+To generate thanks for all commits in next in the last 2 months:
 
 ```
 $ git checkout next
-$ b4 ty --dry-run -a
-```
-
-Or for all commits in the last 1 month:
-
-```
-$ git checkout next
-$ b4 ty --dry-run -a --since=1.month
+$ b4 ty --dry-run -a --since=2.month
 ```
 
 You can then check that all the thanks messages look good before sending.
